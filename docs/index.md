@@ -42,7 +42,7 @@ Read the contract before contributing. It defines what the project is and what i
 | [overview.md](overview.md) | Research | Project summary, research questions, status |
 | [the-idea.md](the-idea.md) | Core claim | The soma as the living unity, its lineage, what would falsify it |
 | [principles.md](principles.md) | Living document | The fifteen design rules and the failure each prevents |
-| [architecture.md](architecture.md) | Design sketch | The layering, the shared soma, the homeostat, the action contract |
+| [architecture.md](architecture.md) | Design sketch | The layering, the shared soma, the homeostat, the action contract, the technical design |
 
 ## Interface and control
 

@@ -40,6 +40,18 @@ The soma owns its data home. The data home is the unit of portability: run the s
 
 A soma exists only while it has at least one vivarium. When the last vivarium disconnects, the soma saves its state and terminates. A single soma can serve multiple vivariums; the shared state keeps a per-vivarium namespace.
 
+## Technical design
+
+**Singleton soma.** One soma per user or machine. The soma is an independent local service. Any app can implement the vivarium SDK to talk to it. The soma is the server; the vivariums are clients. The one-to-many relationship is the default.
+
+**Data home.** `~/.soma-d` on Windows, macOS, and Linux. It contains config, cortexes, data, logs, state, and the git repository. It is a local git repo: the soma commits at checkpoints and can revert to a previous commit. Tracked: config, cortexes, memory, skills, repair history. Ignored: secrets, logs, caches, models, embeddings, socket files, PID files, lock files, environment-specific paths.
+
+**Languages.** The vivarium SDK is JavaScript or TypeScript, published as `vivarium`. The soma and cortexes are Python. The soma can generate and load Python cortexes.
+
+**Transport.** Local socket programming: Unix domain sockets on macOS and Linux, named pipes on Windows. No TCP port. No network exposure. The SDK abstracts the transport.
+
+**Deployment.** The soma runs as a standalone local service. The vivariums connect through the SDK. The soma is purpose-bound: it runs only while at least one vivarium is connected.
+
 ## The soma as the integration layer
 
 The soma is the shared workspace. The cortexes are the specialists. The homeostat is the control shell.

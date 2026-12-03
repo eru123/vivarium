@@ -29,6 +29,26 @@ Open sub-questions:
 - How does the soma handle a child cortex that crashes?
 - How does the soma handle a vivarium that disconnects?
 
+## The technical design
+
+The soma is a singleton local service. The vivariums connect through the JS SDK. The soma and cortexes are Python. The transport is a local socket. The data home is `~/.soma-d`, a git-backed directory.
+
+Open sub-questions:
+
+- What is the socket protocol? JSON-RPC, MessagePack, or a custom protocol?
+- What is the SDK API? Connect, discover, invoke, on, subscribe?
+- How does the SDK abstract Unix sockets and Windows named pipes?
+- What is the git repo structure? Which files are tracked, which are ignored?
+- How does the soma initialize the git repo on first run?
+- How does the soma commit at safe points without blocking the task?
+- How does the soma load Python cortexes? importlib, subprocess, or a virtual environment?
+- How does the soma generate new cortexes? Templates, code generation, or a scaffold?
+- How does the soma test a new cortex before activating it?
+- How does the soma handle a cortex that crashes?
+- How does the soma handle a vivarium that disconnects?
+- How does the soma migrate the data home between machines?
+- How does the soma handle secrets? They are gitignored, but where are they stored?
+
 ## The vivarium dependency and one-to-many
 
 A soma exists only while it has at least one vivarium. A single soma can serve multiple vivariums.

@@ -38,6 +38,12 @@ Autonomic computing named this pattern: self-configuring, self-healing, self-opt
 
 The archive preserves the old organs and their skills.
 
+## The git checkpoint
+
+The data home is a local git repository. The soma commits at safe points: after a successful task, after a repair, before a risky change. If a repair makes things worse, the soma can revert to the previous commit and try a different replacement.
+
+The git history is the soma's memory of its own state changes. It is the audit trail for the repair loop.
+
 ## The unknown-cortex problem
 
 The soma does not know in advance which cortexes it has or needs. It must discover them through probing, errors, and needs. This is the hardest part of the model.

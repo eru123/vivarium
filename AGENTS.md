@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-- **Version:** 1.6.0
+- **Version:** 1.7.0
 - **Status:** Active
 - **Last updated:** 2026-12-03
 
@@ -135,7 +135,7 @@ Do not add a document for a transient note, an unresolved question that belongs 
 
 ## 8. Design and specs
 
-Designs and specs must be documented. The canonical document is `docs/architecture.md`. It already exists and holds the design. Do not create separate `docs/specs.md` or `docs/design.md` unless a decision log entry says so.
+Designs and specs must be documented. The canonical document is `docs/architecture.md`. It already exists and holds the design, including the technical design. Do not create separate `docs/specs.md` or `docs/design.md` unless a decision log entry says so.
 
 No tech stack or implementation has been chosen yet. When one is, record the decision in `docs/decisions/` and update `docs/architecture.md`.
 
@@ -180,6 +180,7 @@ Use the template in `docs/decisions/TEMPLATE.md`.
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.7.0 | 2026-12-04 | Adopt the singleton soma, the ~/.soma-d git-backed data home, the JS SDK and Python soma, and the local socket transport | The project moves from pure theory to a concrete technical design |
 | 1.6.0 | 2026-12-04 | Adopt the soma-vivarium-world ontology; add the theory, task model, repair loop, and exploration policy | The ontology expanded; the docs need to reflect the five-part model |
 | 1.5.0 | 2026-12-03 | Add How to the decision record template | A decision without an implementation path is incomplete |
 | 1.4.0 | 2026-12-03 | Replace the single-file decision log with an ADR system | The project needs searchable, linked decision records that scale |

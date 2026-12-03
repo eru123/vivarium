@@ -1,40 +1,46 @@
 # The Process Model
 
-- **Status:** Active theory. The soma as the main process, the cortexes as its children.
+- **Status:** Active theory. The soma as a singleton local service.
 - **Last updated:** 2026-12-04
 
 ## The process tree
 
 ```
-vivarium (optional parent)
-  └── soma (main process)
-        ├── cortex (child process or thread)
-        ├── cortex (child process or thread)
-        ├── ...
-        └── homeostat (inside the soma)
+vivarium A ─┐
+vivarium B ─┼── soma (singleton local service)
+vivarium C ─┘     ├── cortex (child process or thread)
+                  ├── cortex (child process or thread)
+                  ├── ...
+                  └── homeostat (inside the soma)
 ```
 
-The soma is the main process for all cortexes. It can spawn processes for cortexes, but the parent of a cortex process is the soma. The parent of the soma is the vivarium, or the soma can run independently, depending on the setup.
+The soma is a singular independent process. Any app can implement the vivarium SDK to talk to it. The soma is the server; the vivariums are clients. The one-to-many relationship is the default: one soma, many vivariums.
 
-## The two deployment modes
+The soma is the main process for all cortexes. It can spawn processes for cortexes, but the parent of a cortex process is the soma.
 
-**Embedded.** The vivarium is the parent of the soma. The soma runs as a child process of the app. The SDK uses local IPC: pipes, Unix sockets, shared memory, or a local HTTP endpoint.
+## The deployment
 
-**Standalone.** The soma runs independently, as a service or in a container. The vivarium connects to it. The SDK uses a network API: HTTP, gRPC, or WebSocket. The soma still needs at least one vivarium; without one, it terminates.
+The soma runs as a standalone local service. The vivariums connect through the SDK. The soma listens on a local socket: a Unix domain socket on macOS and Linux, a named pipe on Windows. No TCP port. No network exposure.
 
-## The vivarium dependency
+The soma is purpose-bound: it exists only while it has at least one vivarium. When the last vivarium disconnects, the soma saves its state and terminates. There is no idle soma.
 
-A soma exists only while it has at least one vivarium. A soma without a vivarium has no purpose, so it is killed the moment the last vivarium disconnects.
+## The data home
 
-A single soma can serve multiple vivariums. This is unusual, but it is allowed. The soma is the ops team; the vivariums are the apps it serves. The soma's shared state must keep a per-vivarium namespace so the cortexes do not mix data between apps.
+The data home is `~/.soma-d` on Windows, macOS, and Linux. It contains:
 
-The lifecycle:
+- `config/`: the configuration.
+- `cortexes/`: the cortex code.
+- `data/`: the structured data, including the SQLite database.
+- `logs/`: the trace.
+- `state/`: the runtime state.
+- `.git/`: the local git repository.
 
-- **Vivarium connects.** The soma spawns (or a soma is assigned), loads its data home, and starts serving.
-- **Vivarium disconnects.** If other vivariums remain, the soma keeps serving. If it was the last vivarium, the soma saves its state to the data home and terminates.
-- **No vivarium.** The soma does not run. There is no idle soma.
+The data home is a local git repo. The soma commits at checkpoints and can revert to a previous commit. Some data is tracked; some data is gitignored.
 
-The data home is the persistent artifact. The soma process is ephemeral. The data home survives the soma's death; a new soma is spawned when a vivarium connects again.
+- **Tracked:** config, cortexes, memory, skills, repair history.
+- **Ignored:** secrets, logs, caches, models, embeddings, socket files, PID files, lock files, environment-specific paths.
+
+The data home is the unit of portability. Copy it or clone it to move the soma to another machine.
 
 ## The lifecycle
 
@@ -43,36 +49,39 @@ The data home is the persistent artifact. The soma process is ephemeral. The dat
 - If the soma dies, its cortexes die with it. The data home survives, so the soma can be restarted and restored.
 - The homeostat is inside the soma. It manages the cortex lifecycle and the repair loop.
 
-## The data home
-
-The soma's data and created cortexes live in a single place: the data home. The data home is owned by the soma. It is the unit of portability.
-
-The dry run:
-
-1. Run the soma in an isolated world.
-2. Let it go through the six phases and build its data home.
-3. Export the data home.
-4. Import it into the live world.
-5. The soma boots, detects the new environment, adapts, and runs.
-
-The data home is plug and play because it carries the soma's memory, skills, and cortexes.
-
 ## The SDK
 
-The SDK is the interface between the soma and the vivarium.
+The SDK is called `vivarium`. It is written in JavaScript or TypeScript, so it can be integrated into most projects. The vivarium is the app that implements the SDK.
 
 - The vivarium implements the SDK.
 - The soma talks through the SDK.
 - The vivarium does what the soma instructs.
 - The soma does not need to know the app's internals; it needs to know the SDK.
 
-The SDK is the action contract in product form. It must support both deployment modes: local IPC for embedded, network API for standalone.
+The SDK is the action contract in product form. It abstracts the local socket transport.
 
-## The configuration
+## The languages
 
-The soma boots with a configuration that states its purpose. The configuration tells the soma what it is for: an ops team for a booking system, a billing auditor, a mail sender, and so on.
+- **Vivarium SDK:** JavaScript or TypeScript, published as `vivarium`.
+- **Soma and cortexes:** Python. The soma can generate and load Python cortexes, so it engineers itself.
 
-The configuration is not a spec of the world. It is a statement of intent. The soma still discovers the world through probing.
+## The git-backed state
+
+The data home is a local git repo. The soma commits at checkpoints:
+
+- After a successful task.
+- After a repair.
+- Before a risky change.
+
+The soma can revert to a previous commit if something goes wrong. The git history is the soma's memory of its own state changes.
+
+## The dry run and plug and play
+
+1. Run the soma in an isolated world with a test vivarium.
+2. Let it go through the six phases and build its data home.
+3. Commit the data home.
+4. Clone or copy the data home into the live world.
+5. The soma boots, detects the new environment, adapts, and runs.
 
 ## The implications
 

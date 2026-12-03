@@ -103,6 +103,16 @@ A single soma can serve multiple vivariums. The soma's shared state must keep a 
 
 The data home is the persistent artifact. The soma process is ephemeral. The data home survives the soma's death; a new soma is spawned when a vivarium connects again.
 
+## The data home
+
+The data home is `~/.soma-d` on Windows, macOS, and Linux. It is a local git repository. The soma commits at checkpoints and can revert to a previous commit. Tracked: config, cortexes, memory, skills, repair history. Ignored: secrets, logs, caches, models, embeddings, socket files, PID files, lock files, environment-specific paths.
+
+The data home is the unit of portability. Copy it or clone it to move the soma to another machine.
+
+## The vivarium SDK
+
+The vivarium SDK is called `vivarium`. It is written in JavaScript or TypeScript. The vivarium is the app that implements the SDK. The soma is the server; the vivariums are clients. The transport is a local socket: a Unix domain socket on macOS and Linux, a named pipe on Windows. No TCP port. No network exposure.
+
 ## The examples
 
 - **The gun.** The gun is the vivarium; the reactor is the soma. The gun cannot do anything without the reactor. The reactor is the power and the life.
