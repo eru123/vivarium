@@ -11,7 +11,7 @@ Start here. This index lists every research document in the project, grouped by 
 
 | Document | Status | Covers |
 |---|---|---|
-| [AGENTS.md](../AGENTS.md) | Active, v1.6.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
+| [AGENTS.md](../AGENTS.md) | Active, v1.8.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
 | [decisions/](decisions/) | Active | Architecture Decision Records: index, template, one file per decision |
 
 Read the contract before contributing. It defines what the project is and what it refuses to become.
@@ -81,6 +81,7 @@ Read the contract before contributing. It defines what the project is and what i
 | Document | Status | Covers |
 |---|---|---|
 | [writing-style.md](writing-style.md) | Living document | Writing and communication standards, including commit messages |
+| [installation.md](installation.md) | Active | The one-line install, the data home layout, the gitignore |
 | [references.md](references.md) | Working bibliography | Real works only, no fabricated citations |
 | [glossary.md](glossary.md) | Living document | Terms and definitions |
 

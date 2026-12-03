@@ -37,9 +37,15 @@ The installer must support three platforms and multiple architectures. The Pytho
 
 - `install.sh` for macOS and Linux.
 - `install.ps1` for Windows.
-- The Python build is a standalone distribution, downloaded into `~/.soma-d/python`.
+- The installer downloads the release zip and extracts it into `~/.soma-d`.
+- The release zip is the repo archive from the default branch; it can be overridden with `VIVARIUM_ZIP_URL`.
+- The Python download is pinned to a python-build-standalone release; it can be overridden with `PYTHON_URL_OVERRIDE`.
+- The Python build is extracted into `~/.soma-d/python`.
 - The soma's dependencies are in `~/.soma-d/venv`.
 - The binaries are in `~/.soma-d/bin`.
+- The data home's `.gitignore` excludes `bin/`, `python/`, `venv/`, `logs/`, `cache/`, `tmp/`, secrets, sockets, PID files, and lock files.
+- The installer adds `~/.soma-d/bin` to the PATH.
+- The installer is idempotent: it updates the runtime files and commits the new state to the data home's git repo.
 
 ## Revisit when
 

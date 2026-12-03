@@ -1,0 +1,31 @@
+# Build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+.eggs/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Local bins and runtimes
+bin/
+python/
+
+# OS
+.DS_Store
+Thumbs.db

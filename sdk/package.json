@@ -1,0 +1,12 @@
+{
+  "name": "vivarium",
+  "version": "0.0.1",
+  "description": "The vivarium SDK for Project Vivarium",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["vivarium", "soma", "ai"],
+  "license": "UNLICENSED"
+}

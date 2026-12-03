@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soma"
+version = "0.0.1"
+description = "The soma runtime for Project Vivarium"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+soma = "soma.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["soma*"]

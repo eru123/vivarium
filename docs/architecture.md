@@ -52,9 +52,26 @@ A soma exists only while it has at least one vivarium. When the last vivarium di
 
 **Deployment.** The soma runs as a standalone local service. The vivariums connect through the SDK. The soma is purpose-bound: it runs only while at least one vivarium is connected, or while it has work in progress. A vivarium must call the soma to wake it up. When the last vivarium disconnects, the soma saves and exits unless it has work.
 
-**Installer.** The repository is the single distributor. It contains the installer scripts, the soma, the SDK, and the cortexes. The installer is a one-line command per platform: a shell script for macOS and Linux, a PowerShell script for Windows. It downloads its own Python into `~/.soma-d/python`, installs the soma into `~/.soma-d`, initializes the git repo, and sets up the PATH. The soma's dependencies live in a virtual environment inside `~/.soma-d`.
+**Installer.** The repository is the single distributor. It contains the installer scripts, the soma, the SDK, and the cortexes. The installer is a one-line command per platform: a shell script for macOS and Linux, a PowerShell script for Windows. It downloads the release zip and extracts it into `~/.soma-d`. It downloads a self-contained Python into `~/.soma-d/python`. It creates a virtual environment in `~/.soma-d/venv`, installs the soma, initializes the data home as a git repo, and sets up the PATH. The bins, the Python, the venv, the logs, and the secrets are gitignored.
 
 **Model providers.** The first supported providers are custom base URLs (Anthropic-compatible), OpenAI chat completions, and OpenAI responses. Individual providers are not supported yet. The configuration lives in `~/.soma-d/config/`. The API keys are secrets and are gitignored.
+
+## Repository layout
+
+```
+/
+├── install.sh
+├── install.ps1
+├── soma/           # Python package
+├── sdk/            # JS package (vivarium)
+├── cortexes/       # Python cortex modules
+├── docs/
+├── AGENTS.md
+├── CLAUDE.md
+└── README.md
+```
+
+The repo is the single distributor. The installer downloads the release zip, extracts it into `~/.soma-d`, and sets up the runtime. The data home's `.gitignore` excludes the bins, the Python, the venv, the logs, the caches, the secrets, and the runtime files.
 
 ## The soma as the integration layer
 
