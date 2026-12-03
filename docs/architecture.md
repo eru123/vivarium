@@ -91,18 +91,30 @@ The cortexes read and write to the shared state. The homeostat coordinates and d
 
 ## The cortexes
 
-The cortexes are the organs. They can be heterogeneous:
+The cortexes are the organs. Each is a Python module with a `Cortex` subclass and a `handle` method. Methods are invoked as `<name>.<method>`.
 
-- A log reader.
-- A process watcher.
-- A file writer.
-- A network probe.
-- A planner.
-- A chat cortex (the LLM).
-- A balance sensor.
-- A wheel controller.
+The first cortexes:
 
-Each cortex is dedicated to a purpose. They share information through the soma.
+- `system`: system info, health, disk, memory, processes.
+- `filesystem`: list, read, write, exists, mkdir, remove. Restricted to allowed roots.
+- `scheduler`: add, list, remove, run. Runs cortex methods on an interval.
+- `http`: get, post, request.
+- `database`: query, execute, tables. SQLite.
+- `mail`: send.
+- `calendar`: events, reminders, add, remove.
+- `notifier`: notify, list.
+- `auditor`: check, report.
+- `logger`: tail, search, rotate.
+- `backup`: create, list, restore.
+- `cleanup`: run, preview.
+- `billing`: subscriptions, add_subscription, record_payment, balance, upcoming.
+- `invoicing`: create, list, mark_paid, render.
+- `notes`: add, list, search.
+- `documents`: create_markdown, read.
+- `process`: list, start, stop, status.
+- `search`: files, text.
+
+Destructive methods require `confirm: true`. The filesystem and search cortexes restrict paths to allowed roots. The scheduler keeps the soma alive while it has jobs.
 
 ## The homeostat
 

@@ -6,6 +6,7 @@ import threading
 import time
 
 from . import config, protocol, tasks
+from .cortex_manager import CortexManager
 from .git_home import checkpoint
 from .transport import create_server
 
@@ -21,6 +22,7 @@ class Soma:
         self.stop_event = threading.Event()
         self._lock = threading.Lock()
         self._server = None
+        self.cortex_manager = CortexManager(config.soma_home() / "cortexes")
 
     def status(self) -> dict:
         return {
@@ -31,6 +33,8 @@ class Soma:
             "tasks": self.tasks.count(),
             "uptime_s": round(time.time() - self.started_at, 3),
             "data_home": str(config.soma_home()),
+            "cortexes": len(self.cortex_manager.cortexes),
+            "has_work": self.cortex_manager.has_work() or self.tasks.count() > 0,
         }
 
     def handle(self, conn) -> None:
@@ -71,6 +75,9 @@ class Soma:
                 conn.send(protocol.encode(protocol.response(request_id, True, result)))
             except Exception as exc:
                 conn.send(protocol.encode(protocol.response(request_id, False, error=str(exc))))
+            if method == "stop":
+                if self._server is not None:
+                    self._server.close()
         elif message_type == "notification":
             if message.get("method") == "disconnect":
                 conn.close()
@@ -80,10 +87,17 @@ class Soma:
             return {"ok": True, "pid": os.getpid(), "version": config.VERSION}
         if method == "discover":
             return {
-                "methods": ["wake", "discover", "ping", "status", "echo", "task", "stop"],
+                "methods": ["wake", "discover", "ping", "status", "echo", "task", "stop", "cortex.list", "cortex.status"],
+                "cortexes": self.cortex_manager.list(),
                 "version": config.VERSION,
                 "pid": os.getpid(),
             }
+        if method == "cortex.list":
+            return {"cortexes": self.cortex_manager.list()}
+        if method == "cortex.status":
+            return {"cortexes": self.cortex_manager.status()}
+        if method in self.cortex_manager.methods:
+            return self.cortex_manager.invoke(method, payload)
         if method == "ping":
             return {"pong": True, "version": config.VERSION, "pid": os.getpid()}
         if method == "status":
@@ -99,8 +113,6 @@ class Soma:
             return {"task_id": task_id, "duration_ms": duration_ms}
         if method == "stop":
             self.stop_event.set()
-            if self._server is not None:
-                self._server.close()
             return {"ok": True}
         raise ValueError(f"unknown method: {method}")
 
@@ -109,7 +121,7 @@ class Soma:
             time.sleep(1)
             with self._lock:
                 no_connections = self.connections == 0
-                no_tasks = self.tasks.count() == 0
+                no_tasks = self.tasks.count() == 0 and not self.cortex_manager.has_work()
                 seen = self.has_seen_connection
             if no_connections and no_tasks and seen:
                 logger.info("no connections and no tasks; exiting")
@@ -136,6 +148,17 @@ class Soma:
 
         self._server = create_server(config.socket_path())
         logger.info("soma %s listening on %s", config.VERSION, config.socket_path())
+
+        context = {
+            "home": home,
+            "data_dir": config.data_dir(),
+            "config_dir": config.config_dir(),
+            "logs_dir": config.logs_dir(),
+            "logger": logger,
+            "invoke": self.cortex_manager.invoke,
+        }
+        self.cortex_manager.load_all(context)
+        logger.info("loaded %d cortexes", len(self.cortex_manager.cortexes))
 
         homeostat = threading.Thread(target=self.homeostat, daemon=True)
         homeostat.start()
