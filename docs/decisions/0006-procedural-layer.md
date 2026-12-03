@@ -1,11 +1,11 @@
 # 0006: Reflexes, instincts, and procedural compilation
 
-**ID:** 0006
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** fast loop behavior, learning
-**Deciders:** Jericho Aquino (project owner)
-**References:** [procedural-layer.md](../procedural-layer.md)
+- **ID:** 0006
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** fast loop behavior, learning
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [procedural-layer.md](../procedural-layer.md)
 
 ## Context
 

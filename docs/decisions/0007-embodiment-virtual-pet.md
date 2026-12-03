@@ -1,11 +1,11 @@
 # 0007: Virtual pet on a real machine
 
-**ID:** 0007
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** embodiment, world
-**Deciders:** Jericho Aquino (project owner)
-**References:** [embodiment.md](../embodiment.md)
+- **ID:** 0007
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** embodiment, world
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [embodiment.md](../embodiment.md)
 
 ## Context
 

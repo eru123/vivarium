@@ -1,11 +1,11 @@
 # 0008: Vivarium and SOMA naming
 
-**ID:** 0008
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** project vocabulary
-**Deciders:** Jericho Aquino (project owner)
-**References:** [naming.md](../naming.md)
+- **ID:** 0008
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** project vocabulary
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [naming.md](../naming.md)
 
 ## Context
 

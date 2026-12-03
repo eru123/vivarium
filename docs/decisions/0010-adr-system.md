@@ -1,11 +1,11 @@
 # 0010: Architecture Decision Record system
 
-**ID:** 0010
-**Date:** 2026-12-03T21:48:11+08:00
-**Status:** Accepted
-**Scope:** decision logging
-**Deciders:** Jericho Aquino (project owner)
-**References:** [AGENTS.md](../../AGENTS.md), [README.md](README.md), [TEMPLATE.md](TEMPLATE.md)
+- **ID:** 0010
+- **Date:** 2026-12-03T21:48:11+08:00
+- **Status:** Accepted
+- **Scope:** decision logging
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [AGENTS.md](../../AGENTS.md), [README.md](README.md), [TEMPLATE.md](TEMPLATE.md)
 
 ## Context
 

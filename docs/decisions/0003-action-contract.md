@@ -1,11 +1,11 @@
 # 0003: Explicit, typed, versioned action contract
 
-**ID:** 0003
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** interface between the slow loop and the fast loop
-**Deciders:** Jericho Aquino (project owner)
-**References:** [action-contract.md](../action-contract.md)
+- **ID:** 0003
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** interface between the slow loop and the fast loop
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [action-contract.md](../action-contract.md)
 
 ## Context
 

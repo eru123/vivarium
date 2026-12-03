@@ -1,11 +1,11 @@
 # 0009: Binding contract and documentation rules
 
-**ID:** 0009
-**Date:** 2026-12-03T20:31:03+08:00
-**Status:** Accepted
-**Scope:** governance
-**Deciders:** Jericho Aquino (project owner)
-**References:** [AGENTS.md](../../AGENTS.md), [writing-style.md](../writing-style.md)
+- **ID:** 0009
+- **Date:** 2026-12-03T20:31:03+08:00
+- **Status:** Accepted
+- **Scope:** governance
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [AGENTS.md](../../AGENTS.md), [writing-style.md](../writing-style.md)
 
 ## Context
 

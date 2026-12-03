@@ -1,11 +1,11 @@
 # 0004: Heartbeat plus interrupts
 
-**ID:** 0004
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** slow loop trigger
-**Deciders:** Jericho Aquino (project owner)
-**References:** [trigger-policy.md](../trigger-policy.md)
+- **ID:** 0004
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** slow loop trigger
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [trigger-policy.md](../trigger-policy.md)
 
 ## Context
 

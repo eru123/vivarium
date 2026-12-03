@@ -1,11 +1,11 @@
 # 0005: Episodic, semantic, and procedural memory
 
-**ID:** 0005
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** memory
-**Deciders:** Jericho Aquino (project owner)
-**References:** [memory.md](../memory.md)
+- **ID:** 0005
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** memory
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [memory.md](../memory.md)
 
 ## Context
 

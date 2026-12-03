@@ -1,11 +1,11 @@
 # 0001: The LLM is an organ, not the creature
 
-**ID:** 0001
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** whole project
-**Deciders:** Jericho Aquino (project owner)
-**References:** [the-idea.md](../the-idea.md), [principles.md](../principles.md)
+- **ID:** 0001
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** whole project
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [the-idea.md](../the-idea.md), [principles.md](../principles.md)
 
 ## Context
 

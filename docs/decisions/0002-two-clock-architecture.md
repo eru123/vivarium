@@ -1,11 +1,11 @@
 # 0002: Two-clock architecture
 
-**ID:** 0002
-**Date:** 2026-12-03T18:23:45+08:00
-**Status:** Accepted
-**Scope:** architecture
-**Deciders:** Jericho Aquino (project owner)
-**References:** [architecture.md](../architecture.md)
+- **ID:** 0002
+- **Date:** 2026-12-03T18:23:45+08:00
+- **Status:** Accepted
+- **Scope:** architecture
+- **Deciders:** Jericho Aquino (project owner)
+- **References:** [architecture.md](../architecture.md)
 
 ## Context
 

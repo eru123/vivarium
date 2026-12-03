@@ -1,11 +1,11 @@
 # NNNN: Title
 
-**ID:** NNNN
-**Date:** YYYY-MM-DDTHH:MM:SS+HH:MM
-**Status:** Proposed | Accepted | Rejected | Deprecated | Superseded
-**Scope:** affected modules, services, or packages
-**Deciders:** responsible people or teams, if known
-**References:** related issues, pull requests, or documentation
+- **ID:** NNNN
+- **Date:** YYYY-MM-DDTHH:MM:SS+HH:MM
+- **Status:** Proposed | Accepted | Rejected | Deprecated | Superseded
+- **Scope:** affected modules, services, or packages
+- **Deciders:** responsible people or teams, if known
+- **References:** related issues, pull requests, or documentation
 
 ## Context
 
