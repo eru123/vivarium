@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-**Version:** 1.3.0
+**Version:** 1.4.0
 **Status:** Active
 **Last updated:** 2026-12-03
 
@@ -71,7 +71,7 @@ A non-negotiable can be replaced, but not silently. The old clause stays in the 
 - Speculative claims are labeled as speculative.
 - Documents are updated when decisions change. Stale documents are corrected, not left to contradict the record.
 - Existing documents are brought into this standard when they are next edited.
-- Every add, update, delete, replace, move, or rename of a document is logged in `docs/decisions.md`.
+- Significant technical decisions are recorded in `docs/decisions/`. See section 9.
 - Writing follows `docs/writing-style.md`.
 
 ### Decision record template
@@ -118,7 +118,7 @@ Do not add a document for a transient note, an unresolved question that belongs 
 8. Label speculation as speculation.
 9. Link related documents in both directions where it helps.
 10. Update any document that should now point to the new one.
-11. Log the action in `docs/decisions.md`.
+11. Record the decision in `docs/decisions/` if it is significant.
 
 ### When writing any document
 
@@ -136,38 +136,48 @@ Designs and specs must be documented. The canonical document is `docs/architectu
 
 No tech stack or implementation has been chosen yet. When one is, record the decision in `docs/decisions.md` and update `docs/architecture.md`.
 
-When a design or spec is replaced, log the replacement in `docs/decisions.md`, remove the old content from the document, and add the new content as a separate entry. A deletion and an insertion are two entries, not one. The old entry stays in the log with the reason it was replaced.
+When a design or spec is replaced, create a new decision record, mark the old record Superseded, remove the old content from the document, and add the new content. The old record stays in `docs/decisions/` with the reason it was replaced.
 
-## 9. The decision log
+## 9. Decision records
 
-Every add, update, delete, replace, move, or rename of a document gets an entry in `docs/decisions.md`. The latest entry is on top. Timestamps include the timezone offset.
+Significant technical decisions are recorded in `docs/decisions/`. Each decision gets one Markdown file, named `NNNN-descriptive-title.md`. The index in `docs/decisions/README.md` lists ID, title, scope, status, and link, newest first.
+
+Statuses: Proposed, Accepted, Rejected, Deprecated, Superseded.
 
 Rules:
 
-- One action per entry. A delete and an insert are two entries.
-- Every entry names the documents it affects.
-- Every entry records what changed, why, and the evidence or reason.
-- Every entry records the contract version in force at the time.
-- Do not edit old entries. If a decision is reversed, add a new entry that says so.
+- Check the index before making a significant technical change.
+- Read only the records relevant to the current task.
+- Follow accepted decisions and their documented constraints.
+- If a change conflicts with an accepted decision, report the conflict before proceeding.
+- Create a record for significant technical changes. Do not record routine fixes, formatting, minor refactors, or ordinary implementation details.
+- Update the record and the index as part of the change.
+- Never mark a decision Accepted without explicit approval or documented evidence.
+- Never invent historical rationale, alternatives, approvals, or references.
+- When replacing a decision, create a new record, mark the old one Superseded, and link them. Do not rewrite history.
 
-Entry format:
+Record decisions involving:
 
-```
-## 2026-12-03T20:58:28+08:00 | One-line action
+- System architecture.
+- Module boundaries and responsibilities.
+- Technology and dependency choices.
+- Database design and data ownership.
+- Public APIs and shared contracts.
+- Security and authentication.
+- Infrastructure and deployment.
+- Cross-module conventions.
+- Significant performance and scalability trade-offs.
+- Exceptions to established architectural rules.
 
-**Action:** create | update | delete | replace | move | rename
-**Documents:** the paths affected
-**What:** what changed
-**Why:** the reason
-**Evidence:** the source, discussion, or test
-**Sweep:** what was checked, what changed, what was left alone (for entries that follow the sweep rule)
-**Contract:** the contract version
-```
+Do not record routine bug fixes, formatting changes, minor refactoring, or ordinary implementation details unless they introduce a lasting technical constraint.
+
+Use the template in `docs/decisions/TEMPLATE.md`.
 
 ## Version history
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.4.0 | 2026-12-03 | Replace the single-file decision log with an ADR system | The project needs searchable, linked decision records that scale |
 | 1.3.0 | 2026-12-03 | Add commit message format to the writing style | Commit messages are part of the project's writing standard |
 | 1.2.0 | 2026-12-03 | Add the sweep rule, the design and specs rule, and the decision log | New ideas must be checked against all documents; design and specs need a canonical home; document actions need a durable record |
 | 1.1.0 | 2026-12-03 | Move writing standards to docs/writing-style.md; add document workflow | Keep the contract focused on binding rules and make the style guide easier to update |

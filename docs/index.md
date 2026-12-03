@@ -11,8 +11,8 @@ Start here. This index lists every research document in the project, grouped by 
 
 | Document | Status | Covers |
 |---|---|---|
-| [AGENTS.md](../AGENTS.md) | Active, v1.3.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
-| [decisions.md](decisions.md) | Active log | Every document action, latest on top, with timestamps and timezone |
+| [AGENTS.md](../AGENTS.md) | Active, v1.4.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
+| [decisions/](decisions/) | Active | Architecture Decision Records: index, template, one file per decision |
 
 Read the contract before contributing. It defines what the project is and what it refuses to become.
 
@@ -89,4 +89,4 @@ Read the contract before contributing. It defines what the project is and what i
 - Citations are author-year inline, with full entries in [references.md](references.md).
 - Speculative claims are labeled as such; see [evidence.md](evidence.md) for the full mapping.
 - Writing follows [writing-style.md](writing-style.md).
-- Every document action is logged in [decisions.md](decisions.md).
+- Significant technical decisions are recorded in [decisions/](decisions/).
