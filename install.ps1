@@ -14,16 +14,19 @@ $PythonUrlOverride = $env:PYTHON_URL_OVERRIDE
 function Log($msg) { Write-Host "[soma] $msg" }
 function Fail($msg) { Write-Host "[soma] error: $msg" -ForegroundColor Red; exit 1 }
 
-foreach ($cmd in @("git", "tar")) {
-  if (-not (Get-Command $cmd -ErrorAction SilentlyContinue)) {
-    Fail "missing required command: $cmd"
-  }
+if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
+  Fail "missing required command: git"
+}
+$TarExe = Join-Path $env:SystemRoot "System32\tar.exe"
+if (-not (Test-Path $TarExe)) {
+  Fail "Windows tar.exe not found at $TarExe"
 }
 
-$arch = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString()
+$arch = $env:PROCESSOR_ARCHITECTURE
+if ($env:PROCESSOR_ARCHITEW6432) { $arch = $env:PROCESSOR_ARCHITEW6432 }
 switch ($arch) {
-  "X64" { $ArchKey = "x86_64" }
-  "Arm64" { $ArchKey = "aarch64" }
+  "AMD64" { $ArchKey = "x86_64" }
+  "ARM64" { $ArchKey = "aarch64" }
   default { Fail "unsupported architecture: $arch" }
 }
 
@@ -91,7 +94,7 @@ try {
   Invoke-WebRequest -Uri $PythonUrl -OutFile $PyArchive -UseBasicParsing
   $PyExtract = Join-Path $TempDir "python"
   New-Item -ItemType Directory -Force -Path $PyExtract | Out-Null
-  tar -xzf $PyArchive -C $PyExtract
+  & $TarExe -xzf $PyArchive -C $PyExtract
   $PyDir = Get-ChildItem $PyExtract -Directory | Select-Object -First 1
   if (-not $PyDir) { Fail "could not find the extracted Python directory" }
   $PyHome = Join-Path $SomaHome "python"
