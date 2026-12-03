@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-- **Version:** 1.7.0
+- **Version:** 1.8.0
 - **Status:** Active
 - **Last updated:** 2026-12-03
 
@@ -180,6 +180,7 @@ Use the template in `docs/decisions/TEMPLATE.md`.
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.8.0 | 2026-12-04 | Add the installer, the model providers, and the wake-up and busy-exemption lifecycle | The project moves from design to distribution; the soma needs an installer, a model configuration, and a crash-safe lifecycle |
 | 1.7.0 | 2026-12-04 | Adopt the singleton soma, the ~/.soma-d git-backed data home, the JS SDK and Python soma, and the local socket transport | The project moves from pure theory to a concrete technical design |
 | 1.6.0 | 2026-12-04 | Adopt the soma-vivarium-world ontology; add the theory, task model, repair loop, and exploration policy | The ontology expanded; the docs need to reflect the five-part model |
 | 1.5.0 | 2026-12-03 | Add How to the decision record template | A decision without an implementation path is incomplete |

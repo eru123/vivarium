@@ -11,7 +11,7 @@ The task model is not a thought experiment. It is the operational theory of the 
 
 ## The boot sequence
 
-The soma boots from `~/.soma-d`, listens on the local socket, and serves the connected vivariums. It loads its configuration and its data home. Then it goes through the six phases below. The phases are the boot sequence in action: wake up, stand up, localize, orient, plan, execute. When the last vivarium disconnects, the soma saves its state and terminates.
+The soma is woken by a vivarium call. It boots from `~/.soma-d`, listens on the local socket, and serves the connected vivariums. It loads its configuration and its data home. Then it goes through the six phases below. The phases are the boot sequence in action: wake up, stand up, localize, orient, plan, execute. When the last vivarium disconnects, the soma checks its work: if it has none, it saves and terminates; if it has work, it continues until the work is done, then saves and terminates.
 
 ## The six phases
 

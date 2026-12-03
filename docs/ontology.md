@@ -97,11 +97,11 @@ The soma owns its cortexes and its data home. If a cortex crashes, the soma rest
 
 ## The vivarium dependency
 
-A soma exists only while it has at least one vivarium. A soma without a vivarium has no purpose, so it is killed the moment the last vivarium disconnects.
+A soma exists only while it has at least one vivarium, or while it has work in progress. A soma without a vivarium and without work has no purpose, so it is killed. A vivarium must call the soma to wake it up. If the last vivarium disconnects while the soma has work, the soma finishes the work, saves, and exits. A force stop exits immediately.
 
 A single soma can serve multiple vivariums. The soma's shared state must keep a per-vivarium namespace so the cortexes do not mix data between apps.
 
-The data home is the persistent artifact. The soma process is ephemeral. The data home survives the soma's death; a new soma is spawned when a vivarium connects again.
+The data home is the persistent artifact. The soma process is ephemeral. The data home survives the soma's death; a new soma is spawned when a vivarium calls it again.
 
 ## The data home
 

@@ -49,6 +49,24 @@ Open sub-questions:
 - How does the soma migrate the data home between machines?
 - How does the soma handle secrets? They are gitignored, but where are they stored?
 
+## The installer, the model providers, and the wake-up lifecycle
+
+The repository is the single distributor. The installer downloads its own Python. The first model providers are custom base URLs (Anthropic-compatible), OpenAI chat completions, and OpenAI responses. A vivarium must call the soma to wake it up, and the soma survives a vivarium crash if it has work in progress.
+
+Open sub-questions:
+
+- What is the exact one-line install command for each platform?
+- Which standalone Python build is used, and how is it verified?
+- How does the installer set the PATH without breaking the shell?
+- What is the model configuration format?
+- How are the API keys stored and protected?
+- Does the SDK start the soma, or does it connect to an existing soma?
+- How does the soma track work in progress?
+- What counts as work in progress? A task, a cortex call, a repair?
+- How does the force stop work?
+- What happens if the soma is woken while it is already running?
+- What happens if the last vivarium disconnects during a repair?
+
 ## The vivarium dependency and one-to-many
 
 A soma exists only while it has at least one vivarium. A single soma can serve multiple vivariums.

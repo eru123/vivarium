@@ -22,7 +22,19 @@ The soma is the main process for all cortexes. It can spawn processes for cortex
 
 The soma runs as a standalone local service. The vivariums connect through the SDK. The soma listens on a local socket: a Unix domain socket on macOS and Linux, a named pipe on Windows. No TCP port. No network exposure.
 
-The soma is purpose-bound: it exists only while it has at least one vivarium. When the last vivarium disconnects, the soma saves its state and terminates. There is no idle soma.
+The soma is purpose-bound: it exists only while it has at least one vivarium, or while it has work in progress. A vivarium must call the soma to wake it up. When the last vivarium disconnects, the soma checks its work: if it has none, it saves its state and terminates; if it has work, it continues until the work is done, then saves and terminates. A force stop exits immediately.
+
+## The lifecycle states
+
+```
+dormant → (vivarium call) → waking → running
+running → (last vivarium disconnects, no work) → saving → dormant
+running → (last vivarium disconnects, work in progress) → busy
+busy → (work done) → saving → dormant
+running or busy → (force stop) → dormant
+```
+
+The busy exemption protects the soma from a vivarium crash: if a vivarium dies mid-task, the soma finishes the task and then exits.
 
 ## The data home
 

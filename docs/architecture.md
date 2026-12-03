@@ -50,7 +50,11 @@ A soma exists only while it has at least one vivarium. When the last vivarium di
 
 **Transport.** Local socket programming: Unix domain sockets on macOS and Linux, named pipes on Windows. No TCP port. No network exposure. The SDK abstracts the transport.
 
-**Deployment.** The soma runs as a standalone local service. The vivariums connect through the SDK. The soma is purpose-bound: it runs only while at least one vivarium is connected.
+**Deployment.** The soma runs as a standalone local service. The vivariums connect through the SDK. The soma is purpose-bound: it runs only while at least one vivarium is connected, or while it has work in progress. A vivarium must call the soma to wake it up. When the last vivarium disconnects, the soma saves and exits unless it has work.
+
+**Installer.** The repository is the single distributor. It contains the installer scripts, the soma, the SDK, and the cortexes. The installer is a one-line command per platform: a shell script for macOS and Linux, a PowerShell script for Windows. It downloads its own Python into `~/.soma-d/python`, installs the soma into `~/.soma-d`, initializes the git repo, and sets up the PATH. The soma's dependencies live in a virtual environment inside `~/.soma-d`.
+
+**Model providers.** The first supported providers are custom base URLs (Anthropic-compatible), OpenAI chat completions, and OpenAI responses. Individual providers are not supported yet. The configuration lives in `~/.soma-d/config/`. The API keys are secrets and are gitignored.
 
 ## The soma as the integration layer
 

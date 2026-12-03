@@ -2,10 +2,12 @@
 
 - **ID:** 0018
 - **Date:** 2026-12-04T01:35:00+08:00
-- **Status:** Accepted
+- **Status:** Superseded by 0025
 - **Scope:** soma lifecycle, vivarium relationship
 - **Deciders:** Jericho Aquino (project owner)
 - **References:** [process-model.md](../process-model.md), [ontology.md](../ontology.md)
+
+This record is superseded by [0025](0025-wake-up-and-busy-exemption-lifecycle.md). The vivarium dependency and the one-to-many relationship remain in force. Only the termination rule changes: the soma now survives a vivarium crash if it has work in progress.
 
 ## Context
 

@@ -8,6 +8,7 @@
 - **Action queue:** The first-class object holding pending actions, with TTLs, invalidation conditions, and world versions.
 - **Affordance:** What the world offers the soma: what it can access or use.
 - **Archive:** The storage for deactivated cortexes and their skills.
+- **Busy exemption:** The soma continues when no vivarium is alive but it has work in progress. It saves and exits when the work is done.
 - **Compatibility boundary:** The interface between a cortex and the world. Discovered by the soma, not declared by the vivarium.
 - **Compilation:** The process by which repeated behavior becomes a fast routine that runs without deliberation.
 - **Cortex:** An organ inside the soma. Each is dedicated to a purpose. The cortexes are plural and heterogeneous. The LLM is one cortex among many.
@@ -21,7 +22,9 @@
 - **Git-backed state:** The data home is a local git repository. The soma commits at checkpoints and can revert to a previous commit.
 - **Homeostat:** The self-regulating core of the soma. It maintains stability, allocates the cortexes, provides muscle memory and fast judgment, runs the behind-the-back thinking, and repairs the soma.
 - **Instinct:** An unlearned, drive-linked behavior; one of the expressive primitives.
+- **Installer:** The one-line command that installs the soma, the SDK, and the self-contained Python into `~/.soma-d`.
 - **Local socket:** The transport between the vivarium, the soma, and the cortexes. A Unix domain socket on macOS and Linux, a named pipe on Windows. No TCP port, no network exposure.
+- **Model provider:** The configured LLM backend. The first providers are custom base URLs (Anthropic-compatible), OpenAI chat completions, and OpenAI responses.
 - **Need-driven exploration:** Exploration triggered by a failing cortex or an unmet drive.
 - **Organ lifecycle:** Create, activate, archive, restore, replace.
 - **Procedural memory:** Compiled routines with trigger conditions and expected outcomes.
@@ -29,6 +32,7 @@
 - **Repair loop:** Detect, diagnose, isolate, replace, test, learn.
 - **Salience gate:** The filter that decides whether a surprise is worth attention.
 - **Semantic memory:** Consolidated knowledge about what is true.
+- **Self-contained Python:** The standalone Python downloaded into `~/.soma-d/python`. It does not use the system Python.
 - **Shared soma:** The shared workspace that integrates the cortexes. The soma is the integration layer.
 - **Singleton soma:** One soma per user or machine. The soma is a singular independent process that serves many vivariums.
 - **Slow loop:** A cortex's deliberation loop. It is not the whole soma.
@@ -38,5 +42,6 @@
 - **Veto:** The homeostat's power to reject a cortex proposal that threatens survival-critical variables. Logged.
 - **Vivarium:** The app, the container, the body. It uses the soma. It is dead without the soma.
 - **Vivarium SDK:** The `vivarium` package, written in JavaScript or TypeScript. The integration surface between the vivarium and the soma.
+- **Wake-up call:** The vivarium call that starts the soma. The soma is dormant until a vivarium calls it.
 - **World:** The platform, the environment. It defines what is possible and shapes the cortex, the soma, and the vivarium.
 - **World version:** A monotonically increasing identifier for the state of the world at a point in time.

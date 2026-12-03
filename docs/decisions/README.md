@@ -41,11 +41,14 @@ Newest first.
 
 | ID | Title | Scope | Status | Link |
 |---|---|---|---|---|
+| 0025 | The wake-up and busy-exemption lifecycle | soma lifecycle | Accepted | [0025-wake-up-and-busy-exemption-lifecycle.md](0025-wake-up-and-busy-exemption-lifecycle.md) |
+| 0024 | The model provider configuration | model configuration | Accepted | [0024-model-provider-configuration.md](0024-model-provider-configuration.md) |
+| 0023 | The installer and the self-contained Python | installation, distribution | Accepted | [0023-installer-and-self-contained-python.md](0023-installer-and-self-contained-python.md) |
 | 0022 | The local socket transport, no open port | transport, security | Accepted | [0022-local-socket-transport.md](0022-local-socket-transport.md) |
 | 0021 | The language split: JS SDK, Python soma and cortexes | languages, toolchain | Accepted | [0021-language-split-js-sdk-python-soma.md](0021-language-split-js-sdk-python-soma.md) |
 | 0020 | The ~/.soma-d data home and the git-backed state | data home, persistence | Accepted | [0020-soma-d-data-home-and-git-backed-state.md](0020-soma-d-data-home-and-git-backed-state.md) |
 | 0019 | The singleton soma and the vivarium SDK | deployment, integration | Accepted | [0019-singleton-soma-and-vivarium-sdk.md](0019-singleton-soma-and-vivarium-sdk.md) |
-| 0018 | The vivarium dependency and the one-to-many relationship | soma lifecycle | Accepted | [0018-vivarium-dependency-and-one-to-many.md](0018-vivarium-dependency-and-one-to-many.md) |
+| 0018 | The vivarium dependency and the one-to-many relationship | soma lifecycle | Superseded by 0025 | [0018-vivarium-dependency-and-one-to-many.md](0018-vivarium-dependency-and-one-to-many.md) |
 | 0017 | The process model | process architecture, deployment | Accepted | [0017-process-model.md](0017-process-model.md) |
 | 0016 | The shared soma as the integration layer | soma integration | Accepted | [0016-shared-soma-integration-layer.md](0016-shared-soma-integration-layer.md) |
 | 0015 | The six-phase task model | task execution | Accepted | [0015-six-phase-task-model.md](0015-six-phase-task-model.md) |
