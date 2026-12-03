@@ -62,3 +62,7 @@ See [docs/ontology.md](docs/ontology.md) and [docs/naming.md](docs/naming.md).
 ## Scope
 
 This is a research project. The installer is a probe, not a product. The runtime is not implemented yet. The documents distinguish established results from engineering hypotheses and testable predictions. See [docs/evidence.md](docs/evidence.md).
+
+## License
+
+Apache 2.0. See [LICENSE](LICENSE).

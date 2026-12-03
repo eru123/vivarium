@@ -8,5 +8,5 @@
     "test": "node --test"
   },
   "keywords": ["vivarium", "soma", "ai"],
-  "license": "UNLICENSED"
+  "license": "Apache-2.0"
 }
