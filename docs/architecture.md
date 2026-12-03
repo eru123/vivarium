@@ -65,7 +65,7 @@ A soma exists only while it has at least one vivarium. When the last vivarium di
 ├── install.sh
 ├── install.ps1
 ├── soma/           # Python package
-├── sdk/            # JS package (vivarium)
+├── vivarium/       # JS package (vivarium SDK)
 ├── cortexes/       # Python cortex modules
 ├── docs/
 ├── AGENTS.md

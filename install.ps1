@@ -70,7 +70,7 @@ try {
   if (-not $ReleaseDir) { Fail "could not find the soma runtime in the release zip" }
 
   Log "copying runtime files"
-  foreach ($dir in @("soma", "sdk", "cortexes")) {
+  foreach ($dir in @("soma", "vivarium", "cortexes")) {
     $src = Join-Path $ReleaseDir.FullName $dir
     if (Test-Path $src) {
       $dst = Join-Path $SomaHome $dir

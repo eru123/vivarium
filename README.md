@@ -41,7 +41,7 @@ The soma contains many cortexes (organs) and one homeostat. The cortexes share i
 ├── install.sh
 ├── install.ps1
 ├── soma/           # Python package
-├── sdk/            # JS package (vivarium)
+├── vivarium/       # JS package (vivarium SDK)
 ├── cortexes/       # Python cortex modules
 ├── docs/
 ├── AGENTS.md

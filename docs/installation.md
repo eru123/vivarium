@@ -41,7 +41,7 @@ The installer is idempotent. It updates the runtime files, keeps the user data, 
 ├── docs/        # the documentation
 ├── logs/        # the trace (gitignored)
 ├── python/      # self-contained Python (gitignored)
-├── sdk/         # the vivarium SDK
+├── vivarium/    # the vivarium SDK
 ├── soma/        # the soma runtime
 ├── state/       # runtime state
 ├── tmp/         # temporary files (gitignored)

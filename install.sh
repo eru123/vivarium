@@ -90,7 +90,7 @@ fi
 [ -n "$RELEASE_DIR" ] || fail "could not find the soma runtime in the release zip"
 
 log "copying runtime files"
-for dir in soma sdk cortexes; do
+for dir in soma vivarium cortexes; do
   if [ -d "$RELEASE_DIR/$dir" ]; then
     mkdir -p "$SOMA_HOME/$dir"
     cp -R "$RELEASE_DIR/$dir/." "$SOMA_HOME/$dir/"
