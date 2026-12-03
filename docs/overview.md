@@ -1,7 +1,7 @@
 # Project Vivarium: Overview
 
-**Status:** Research. No implementation.
-**Last updated:** 2026-12-03
+- **Status:** Research. No implementation.
+- **Last updated:** 2026-12-03
 
 ## Summary
 

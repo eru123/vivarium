@@ -1,7 +1,7 @@
 # Architecture Decision Records
 
-**Status:** Active
-**Last updated:** 2026-12-03
+- **Status:** Active
+- **Last updated:** 2026-12-03
 
 This directory holds the project's architecture decision records (ADRs). Each record captures one significant technical decision: the context, the decision, the rationale, the alternatives, the consequences, and the conditions for revisiting it.
 

@@ -1,7 +1,7 @@
 # Writing Style
 
-**Status:** Living document.
-**Last updated:** 2026-12-03
+- **Status:** Living document.
+- **Last updated:** 2026-12-03
 
 This is the writing standard for Project Vivarium. It applies to documentation, comments, commit messages, and responses. [AGENTS.md](../AGENTS.md) references it. Changes follow the amendment process in AGENTS.md.
 

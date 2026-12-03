@@ -1,8 +1,8 @@
 # Project Vivarium: Binding Contract
 
-**Version:** 1.4.0
-**Status:** Active
-**Last updated:** 2026-12-03
+- **Version:** 1.4.0
+- **Status:** Active
+- **Last updated:** 2026-12-03
 
 This file is the binding contract for Project Vivarium. Read it before doing anything in this repository.
 

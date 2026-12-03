@@ -1,7 +1,7 @@
 # Project Vivarium: Documentation Index
 
-**Status:** Research. No implementation.
-**Last updated:** 2026-12-03
+- **Status:** Research. No implementation.
+- **Last updated:** 2026-12-03
 
 > The LLM must not be the creature. It must be an organ inside a creature that runs without it.
 
