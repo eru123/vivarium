@@ -1,6 +1,7 @@
 # The Two-Clock Architecture
 
 **Status:** Design sketch. Not implemented.
+**Role:** Canonical design and spec record (AGENTS.md, section 8).
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-**Version:** 1.1.0
+**Version:** 1.2.0
 **Status:** Active
 **Last updated:** 2026-12-03
 
@@ -49,6 +49,8 @@ These rules can change without changing what the project is. Changes follow the 
 - Component names, as long as the roles stay distinct.
 - Document structure and formatting.
 - The writing style specifics in `docs/writing-style.md`.
+- The design and spec location in section 8.
+- The decision log format in section 9.
 
 ## 5. Amendment process
 
@@ -56,7 +58,7 @@ These rules can change without changing what the project is. Changes follow the 
 2. Record the reason: what changed, why, and what evidence or experience supports it.
 3. Update the affected documents in `docs/`. Do not leave the old decision in place without a note.
 4. Bump the contract version. A non-negotiable change bumps the major version. An updatable rule change bumps the minor version. A clarification bumps the patch version.
-5. Record the change in the version history.
+5. Record the change in the version history and in `docs/decisions.md`.
 
 A non-negotiable can be replaced, but not silently. The old clause stays in the history with the reason it was replaced.
 
@@ -69,6 +71,7 @@ A non-negotiable can be replaced, but not silently. The old clause stays in the 
 - Speculative claims are labeled as speculative.
 - Documents are updated when decisions change. Stale documents are corrected, not left to contradict the record.
 - Existing documents are brought into this standard when they are next edited.
+- Every add, update, delete, replace, move, or rename of a document is logged in `docs/decisions.md`.
 - Writing follows `docs/writing-style.md`.
 
 ### Decision record template
@@ -83,6 +86,14 @@ When: the date and the contract version.
 ```
 
 ## 7. Adding and writing documents
+
+### The sweep rule
+
+When a new idea, suggestion, or addition arrives, do not write immediately. First traverse every document in `docs/` and check whether the new input requires an update, change, or deletion anywhere.
+
+Record the sweep in `docs/decisions.md`: what you checked, what you changed, and what you left alone. Then write.
+
+This rule exists so the knowledge base stays coherent. A new idea that contradicts an old document is not a new idea until the contradiction is resolved.
 
 ### When to add a document
 
@@ -107,6 +118,7 @@ Do not add a document for a transient note, an unresolved question that belongs 
 8. Label speculation as speculation.
 9. Link related documents in both directions where it helps.
 10. Update any document that should now point to the new one.
+11. Log the action in `docs/decisions.md`.
 
 ### When writing any document
 
@@ -118,9 +130,44 @@ Do not add a document for a transient note, an unresolved question that belongs 
 - When a document is superseded, mark it as superseded and point to the replacement. Do not delete it silently if other documents link to it.
 - Follow `docs/writing-style.md` for the writing itself.
 
+## 8. Design and specs
+
+Designs and specs must be documented. The canonical document is `docs/architecture.md`. It already exists and holds the design. Do not create separate `docs/specs.md` or `docs/design.md` unless a decision log entry says so.
+
+No tech stack or implementation has been chosen yet. When one is, record the decision in `docs/decisions.md` and update `docs/architecture.md`.
+
+When a design or spec is replaced, log the replacement in `docs/decisions.md`, remove the old content from the document, and add the new content as a separate entry. A deletion and an insertion are two entries, not one. The old entry stays in the log with the reason it was replaced.
+
+## 9. The decision log
+
+Every add, update, delete, replace, move, or rename of a document gets an entry in `docs/decisions.md`. The latest entry is on top. Timestamps include the timezone offset.
+
+Rules:
+
+- One action per entry. A delete and an insert are two entries.
+- Every entry names the documents it affects.
+- Every entry records what changed, why, and the evidence or reason.
+- Every entry records the contract version in force at the time.
+- Do not edit old entries. If a decision is reversed, add a new entry that says so.
+
+Entry format:
+
+```
+## 2026-12-03T20:58:28+08:00 | One-line action
+
+**Action:** create | update | delete | replace | move | rename
+**Documents:** the paths affected
+**What:** what changed
+**Why:** the reason
+**Evidence:** the source, discussion, or test
+**Sweep:** what was checked, what changed, what was left alone (for entries that follow the sweep rule)
+**Contract:** the contract version
+```
+
 ## Version history
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.2.0 | 2026-12-03 | Add the sweep rule, the design and specs rule, and the decision log | New ideas must be checked against all documents; design and specs need a canonical home; document actions need a durable record |
 | 1.1.0 | 2026-12-03 | Move writing standards to docs/writing-style.md; add document workflow | Keep the contract focused on binding rules and make the style guide easier to update |
 | 1.0.0 | 2026-12-03 | Initial contract | First binding version |
