@@ -43,6 +43,8 @@ The installer must support three platforms and multiple architectures. The Pytho
 - The Python build is extracted into `~/.soma-d/python`.
 - The soma's dependencies are in `~/.soma-d/venv`.
 - The binaries are in `~/.soma-d/bin`.
+- The soma uses a `src` layout: `soma/src/soma`.
+- The wrappers use `python -P` to avoid the outer `soma/` folder shadowing the package.
 - The data home's `.gitignore` excludes `bin/`, `python/`, `venv/`, `logs/`, `cache/`, `tmp/`, secrets, sockets, PID files, and lock files.
 - The installer adds `~/.soma-d/bin` to the PATH.
 - The installer is idempotent: it updates the runtime files and commits the new state to the data home's git repo.

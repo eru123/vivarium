@@ -41,6 +41,7 @@ Newest first.
 
 | ID | Title | Scope | Status | Link |
 |---|---|---|---|---|
+| 0026 | The local NDJSON protocol and the first methods | SDK, soma, protocol | Accepted | [0026-local-ndjson-protocol-and-first-methods.md](0026-local-ndjson-protocol-and-first-methods.md) |
 | 0025 | The wake-up and busy-exemption lifecycle | soma lifecycle | Accepted | [0025-wake-up-and-busy-exemption-lifecycle.md](0025-wake-up-and-busy-exemption-lifecycle.md) |
 | 0024 | The model provider configuration | model configuration | Accepted | [0024-model-provider-configuration.md](0024-model-provider-configuration.md) |
 | 0023 | The installer and the self-contained Python | installation, distribution | Accepted | [0023-installer-and-self-contained-python.md](0023-installer-and-self-contained-python.md) |

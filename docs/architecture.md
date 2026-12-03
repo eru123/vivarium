@@ -50,6 +50,8 @@ A soma exists only while it has at least one vivarium. When the last vivarium di
 
 **Transport.** Local socket programming: Unix domain sockets on macOS and Linux, named pipes on Windows. No TCP port. No network exposure. The SDK abstracts the transport.
 
+**Protocol.** Newline-delimited JSON (NDJSON) over the local socket. A request is `{ "id", "type": "request", "method", "payload" }`. A response is `{ "id", "type": "response", "ok", "result" }` or `{ "id", "type": "response", "ok": false, "error" }`. An event is `{ "type": "event", "event", "payload" }`. The first methods are `wake`, `discover`, `ping`, `status`, `echo`, `task`, and `stop`. The SDK connects to the socket; if the socket is not available, it spawns the soma with `serve` and waits.
+
 **Deployment.** The soma runs as a standalone local service. The vivariums connect through the SDK. The soma is purpose-bound: it runs only while at least one vivarium is connected, or while it has work in progress. A vivarium must call the soma to wake it up. When the last vivarium disconnects, the soma saves and exits unless it has work.
 
 **Installer.** The repository is the single distributor. It contains the installer scripts, the soma, the SDK, and the cortexes. The installer is a one-line command per platform: a shell script for macOS and Linux, a PowerShell script for Windows. It downloads the release zip and extracts it into `~/.soma-d`. It downloads a self-contained Python into `~/.soma-d/python`. It creates a virtual environment in `~/.soma-d/venv`, installs the soma, initializes the data home as a git repo, and sets up the PATH. The bins, the Python, the venv, the logs, and the secrets are gitignored.

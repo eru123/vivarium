@@ -100,7 +100,7 @@ try {
   @"
 @echo off
 if "%SOMA_HOME%"=="" set SOMA_HOME=%USERPROFILE%\.soma-d
-"%SOMA_HOME%\venv\Scripts\python.exe" -m soma %*
+"%SOMA_HOME%\venv\Scripts\python.exe" -P -m soma %*
 "@ | Set-Content -Path $SomaCmd -Encoding ASCII
 
   Log "initializing the data home as a git repo"

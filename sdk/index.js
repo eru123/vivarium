@@ -1,5 +1,3 @@
-export const name = "vivarium";
-
-export function connect() {
-  throw new Error("vivarium SDK is not implemented yet");
-}
+export { createClient, VivariumClient } from "./lib/client.js";
+export { connect, ensureSoma, socketPath, somaBin } from "./lib/transport.js";
+export { encode, decode, request } from "./lib/protocol.js";

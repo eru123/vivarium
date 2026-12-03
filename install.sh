@@ -114,7 +114,7 @@ cat > "$SOMA_HOME/bin/soma" <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
 SOMA_HOME="${SOMA_HOME:-$HOME/.soma-d}"
-exec "$SOMA_HOME/venv/bin/python" -m soma "$@"
+exec "$SOMA_HOME/venv/bin/python" -P -m soma "$@"
 EOF
 chmod +x "$SOMA_HOME/bin/soma"
 
