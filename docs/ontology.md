@@ -81,6 +81,20 @@ The archive preserves the old organs and their skills. The soma can return to a 
 
 The cortexes are many, but the information is one. The soma is the shared workspace that lets them work as one organism. The shared state holds the task, the pose, the map, the plan, and the sensor readings. The homeostat coordinates.
 
+## The process model
+
+The soma is the main process for all cortexes. It can spawn processes for cortexes, but the parent of a cortex process is the soma. The parent of the soma is the vivarium, or the soma can run independently, depending on the setup.
+
+```
+vivarium (optional parent)
+  └── soma (main process)
+        ├── cortex (child process or thread)
+        ├── cortex (child process or thread)
+        └── homeostat (inside the soma)
+```
+
+The soma owns its cortexes and its data home. If a cortex crashes, the soma restarts or replaces it. If the soma dies, its cortexes die with it, but the data home survives.
+
 ## The examples
 
 - **The gun.** The gun is the vivarium; the reactor is the soma. The gun cannot do anything without the reactor. The reactor is the power and the life.

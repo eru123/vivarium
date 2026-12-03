@@ -41,6 +41,20 @@ world
 
 The vivarium uses the soma. The soma contains the cortexes and the homeostat. The soma and the vivarium live in the world. The world shapes all of it.
 
+## The process model
+
+The soma is the main process for all cortexes. It can spawn processes for cortexes, but the parent of a cortex process is the soma. The parent of the soma is the vivarium, or the soma can run independently, depending on the setup.
+
+```
+vivarium (optional parent)
+  └── soma (main process)
+        ├── cortex (child process or thread)
+        ├── cortex (child process or thread)
+        └── homeostat (inside the soma)
+```
+
+The soma owns its cortexes and its data home. The data home is the unit of portability: run the soma in an isolated world, export the data home, import it into the live world, and the soma adapts.
+
 ## The compatibility boundary
 
 A cortex is built for a world. If the world does not match the cortex's assumptions, the cortex produces errors. A cortex built for Windows on a Linux world is incompatible. The soma, the world, and the homeostat work together to repair it.

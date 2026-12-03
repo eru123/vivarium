@@ -19,6 +19,25 @@ world
 
 The world is the platform. The vivarium is the app that uses the soma. The soma contains the cortexes and the homeostat. The homeostat regulates the soma and repairs it.
 
+## Process model and deployment
+
+The soma is the main process for all cortexes. The cortexes can be child processes or threads of the soma. The parent of the soma is the vivarium, or the soma can run independently.
+
+```
+vivarium (optional parent)
+  └── soma (main process)
+        ├── cortex (child process or thread)
+        ├── cortex (child process or thread)
+        └── homeostat (inside the soma)
+```
+
+There are two deployment modes:
+
+- **Embedded.** The vivarium is the parent of the soma. The SDK uses local IPC: pipes, Unix sockets, shared memory, or a local HTTP endpoint.
+- **Standalone.** The soma runs independently, as a service or in a container. The vivarium connects to it. The SDK uses a network API: HTTP, gRPC, or WebSocket.
+
+The soma owns its data home. The data home is the unit of portability: run the soma in an isolated world, export the data home, import it into the live world, and the soma adapts.
+
 ## The soma as the integration layer
 
 The soma is the shared workspace. The cortexes are the specialists. The homeostat is the control shell.

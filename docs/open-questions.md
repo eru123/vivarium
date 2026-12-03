@@ -15,6 +15,20 @@ The exploration policy is dual-mode: need-driven when something fails, curiosity
 
 The "observe or act" ladder is now generalized to sense, express, act inside, act outside with a grant. The chat cortex is one channel, not the measure of the organism.
 
+## Process model and deployment
+
+The soma is the main process for all cortexes. The cortexes can be child processes or threads. The vivarium can be the parent of the soma (embedded) or the soma can run independently (standalone).
+
+Open sub-questions:
+
+- What is the data home? A directory, a database, a volume, or a combination?
+- What is the SDK transport? Local IPC for embedded, network API for standalone, or both?
+- What is the export/import format for the data home?
+- How does the soma discover the vivarium's capabilities through the SDK?
+- What is the configuration format? A file, environment variables, a manifest, or a mix?
+- How does the soma handle a child cortex that crashes?
+- How does the soma handle a vivarium that disconnects?
+
 ## What is the shared state representation?
 
 The soma is the integration layer. The cortexes share information through it. But what is the representation? Is it a blackboard, a tuple space, a key-value store, an event log, a graph? How do the cortexes read and write without stepping on each other? How does the homeostat resolve conflicts?

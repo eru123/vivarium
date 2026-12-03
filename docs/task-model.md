@@ -9,6 +9,10 @@ The task is the unit of work: move from point A to point B, recover a service, f
 
 The task model is not a thought experiment. It is the operational theory of the soma. The robot is an analogy. The real target is a desktop or server app.
 
+## The boot sequence
+
+The soma boots with a configuration that states its purpose. It loads its data home. Then it goes through the six phases below. The phases are the boot sequence in action: wake up, stand up, localize, orient, plan, execute.
+
 ## The six phases
 
 ### 1. Wake up

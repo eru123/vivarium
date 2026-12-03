@@ -30,6 +30,7 @@ Read the contract before contributing. It defines what the project is and what i
 |---|---|---|
 | [theory.md](theory.md) | Active theory | The central claim, the five parts, the core claims, the falsification criteria |
 | [ontology.md](ontology.md) | Active | Vivarium, soma, cortex, world, homeostat; compatibility boundary; organ lifecycle; shared soma |
+| [process-model.md](process-model.md) | Active theory | The soma as main process, cortexes as children, embedded and standalone deployment, the SDK, the data home |
 | [task-model.md](task-model.md) | Active theory | Wake up, stand up, localize, orient, plan, execute; the robot analogy; the desktop/server translation |
 | [repair-loop.md](repair-loop.md) | Active theory | The compatibility boundary, detect-diagnose-isolate-replace-test-learn, the driver analogy |
 | [exploration-policy.md](exploration-policy.md) | Active theory | Need-driven and curiosity-driven exploration, the safety constraint, the formalization |
