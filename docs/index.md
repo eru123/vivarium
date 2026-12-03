@@ -11,7 +11,7 @@ Start here. This index lists every research document in the project, grouped by 
 
 | Document | Status | Covers |
 |---|---|---|
-| [AGENTS.md](../AGENTS.md) | Active, v1.0.0 | Binding rules: non-negotiables, updatable rules, amendment process, writing standards |
+| [AGENTS.md](../AGENTS.md) | Active, v1.1.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
 
 Read the contract before contributing. It defines what the project is and what it refuses to become.
 
@@ -67,6 +67,7 @@ Read the contract before contributing. It defines what the project is and what i
 
 | Document | Status | Covers |
 |---|---|---|
+| [writing-style.md](writing-style.md) | Living document | Writing and communication standards for the project |
 | [references.md](references.md) | Working bibliography | Real works only, no fabricated citations |
 | [glossary.md](glossary.md) | Living document | Terms and definitions |
 
@@ -86,4 +87,4 @@ Read the contract before contributing. It defines what the project is and what i
 - Each document opens with a **Status** line: *Core claim*, *Design sketch*, *Research log*, *Chosen direction*, *Unresolved*.
 - Citations are author-year inline, with full entries in [references.md](references.md).
 - Speculative claims are labeled as such; see [evidence.md](evidence.md) for the full mapping.
-- Writing follows Appendix A of [AGENTS.md](../AGENTS.md).
+- Writing follows [writing-style.md](writing-style.md).

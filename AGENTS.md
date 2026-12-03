@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-**Version:** 1.0.0
+**Version:** 1.1.0
 **Status:** Active
 **Last updated:** 2026-12-03
 
@@ -48,7 +48,7 @@ These rules can change without changing what the project is. Changes follow the 
 - The build order and milestones.
 - Component names, as long as the roles stay distinct.
 - Document structure and formatting.
-- The writing style specifics in Appendix A.
+- The writing style specifics in `docs/writing-style.md`.
 
 ## 5. Amendment process
 
@@ -69,7 +69,7 @@ A non-negotiable can be replaced, but not silently. The old clause stays in the 
 - Speculative claims are labeled as speculative.
 - Documents are updated when decisions change. Stale documents are corrected, not left to contradict the record.
 - Existing documents are brought into this standard when they are next edited.
-- Writing follows Appendix A.
+- Writing follows `docs/writing-style.md`.
 
 ### Decision record template
 
@@ -82,103 +82,45 @@ Where: the documents or code it affects.
 When: the date and the contract version.
 ```
 
-## Appendix A: Writing and Communication Standards
+## 7. Adding and writing documents
 
-### A.1 General style
+### When to add a document
 
-- Use plain, simple, natural English.
-- Be direct and concise.
-- Write like a person explaining something to another person.
-- Clarity beats impressive writing.
-- Use common words.
-- Keep sentences and paragraphs short.
-- Cut unnecessary explanation, repetition, and filler.
-- Do not sound formal, robotic, or promotional.
-- Do not use em dashes unless necessary.
-- No emojis unless explicitly requested.
-- Do not force humor, personality, or enthusiasm.
-- Use technical terms only when they help.
-- Do not overformat with headings, bold text, or lists.
-- Do not sacrifice accuracy for brevity.
+Add a document when the content is stable enough to be referenced later and does not fit an existing document without making that document incoherent. Good reasons:
 
-### A.2 Documentation
+- A new subsystem or research area needs its own design.
+- A decision has lasting consequences and needs a record.
+- Other documents will cite it.
+- A reference work (style, bibliography, glossary) needs a home.
 
-- Write for people who need to understand or use something.
-- Focus on what it does, why it matters, and how to use it.
-- Use simple, descriptive headings.
-- Give practical examples when they help.
-- Explain only what needs explaining.
-- Avoid long introductions and unnecessary summaries.
-- Do not repeat what the code already says.
-- Avoid marketing language and exaggerated claims.
-- Keep documentation accurate, practical, and easy to maintain.
-- Write for the maintainer who arrives in six months. They do not have your context.
+Do not add a document for a transient note, an unresolved question that belongs in `open-questions.md`, or a topic that fits an existing document. Edit the existing document instead.
 
-### A.3 Code and comments
+### How to add a document
 
-- Write simple, readable, maintainable code.
-- Prefer straightforward solutions over clever ones.
-- Use clear names for variables, functions, and classes.
-- Follow the project's existing style.
-- Avoid unnecessary abstractions and overengineering.
-- Comment only when it adds useful context. Explain why, not what.
-- Keep comments short and natural.
-- No decorative comments or section separators.
-- Do not add features or complexity that were not requested.
-- Keep error messages clear, specific, and helpful.
+1. Check `docs/index.md` and the existing documents for overlap. If the topic fits an existing document, edit that one.
+2. Choose a lowercase kebab-case filename that describes the content.
+3. Add the document to `docs/index.md` in the right group, with a status and a one-line description.
+4. Open with a Status line.
+5. State what the document covers and why it exists.
+6. Record decisions with what, why, where, and when.
+7. Cite with author-year inline and add full entries to `references.md`.
+8. Label speculation as speculation.
+9. Link related documents in both directions where it helps.
+10. Update any document that should now point to the new one.
 
-### A.4 Responses
+### When writing any document
 
-- Answer the question directly.
-- Start with the answer, not an introduction.
-- Give enough to understand the answer, and no more.
-- Do not restate the request.
-- Avoid unnecessary greetings, compliments, and acknowledgments.
-- Do not explain obvious things.
-- Use bullet points only when they improve readability.
-- Be honest about uncertainty, limitations, and mistakes.
-- Do not claim something works or was tested unless it was.
-- When completing a task, say what changed and mention important issues.
-- Do not end every response with a follow-up question or an offer of help.
-
-### A.5 Language to avoid
-
-Avoid phrases like:
-
-- "Certainly!"
-- "Absolutely!"
-- "Great question!"
-- "Let's dive in."
-- "It's important to note that..."
-- "In today's fast-paced world..."
-- "Furthermore..."
-- "Moreover..."
-- "In conclusion..."
-- "Seamlessly integrate"
-- "Robust and scalable solution"
-- "Leverage cutting-edge technology"
-
-Use these words only when they have a genuine and specific purpose.
-
-### A.6 Examples
-
-Avoid: "This function leverages a robust validation mechanism to ensure seamless and efficient data processing."
-Prefer: "This function validates the input before processing it."
-
-Avoid: "I have successfully implemented the requested changes to enhance the overall functionality of the application."
-Prefer: "Updated the login validation and fixed the error handling."
-
-Avoid: "Initialize the user variable with the retrieved user object."
-Prefer: no comment if the code is self-explanatory.
-
-### A.7 Core principle
-
-Write only what is necessary. Keep it clear, natural, and useful. The goal is to communicate, not to impress.
-
-If something can be explained in one sentence, do not use three. Prefer simple writing over polished writing, and practical solutions over impressive ones.
+- One document, one purpose.
+- Write for the maintainer who arrives in six months.
+- Prefer editing an existing document over creating a new one.
+- Keep the Status line accurate.
+- Correct stale documents instead of leaving contradictions.
+- When a document is superseded, mark it as superseded and point to the replacement. Do not delete it silently if other documents link to it.
+- Follow `docs/writing-style.md` for the writing itself.
 
 ## Version history
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.1.0 | 2026-12-03 | Move writing standards to docs/writing-style.md; add document workflow | Keep the contract focused on binding rules and make the style guide easier to update |
 | 1.0.0 | 2026-12-03 | Initial contract | First binding version |
