@@ -11,7 +11,7 @@ Start here. This index lists every research document in the project, grouped by 
 
 | Document | Status | Covers |
 |---|---|---|
-| [AGENTS.md](../AGENTS.md) | Active, v1.2.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
+| [AGENTS.md](../AGENTS.md) | Active, v1.3.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
 | [decisions.md](decisions.md) | Active log | Every document action, latest on top, with timestamps and timezone |
 
 Read the contract before contributing. It defines what the project is and what it refuses to become.
@@ -68,7 +68,7 @@ Read the contract before contributing. It defines what the project is and what i
 
 | Document | Status | Covers |
 |---|---|---|
-| [writing-style.md](writing-style.md) | Living document | Writing and communication standards for the project |
+| [writing-style.md](writing-style.md) | Living document | Writing and communication standards, including commit messages |
 | [references.md](references.md) | Working bibliography | Real works only, no fabricated citations |
 | [glossary.md](glossary.md) | Living document | Terms and definitions |
 

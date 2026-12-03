@@ -7,6 +7,18 @@ Every add, update, delete, replace, move, or rename of a document is recorded he
 
 ---
 
+## 2026-12-03T21:02:52+08:00 | Add commit message format to the writing style
+
+**Action:** update
+**Documents:** docs/writing-style.md, AGENTS.md, docs/index.md, docs/decisions.md
+**What:** Added a commit message section to the writing style: Conventional Commits, atomic commits, subject and body rules, no AI signatures, no secrets. Bumped the contract to 1.3.0.
+**Why:** Commit messages are part of the project's writing and were not covered by the standard.
+**Evidence:** Discussion on 2026-12-03.
+**Sweep:** Checked AGENTS.md, docs/index.md, docs/writing-style.md, and the rest of docs/. Changed the style doc, the contract version and history, and the index description. Left the research documents unchanged.
+**Contract:** 1.3.0
+
+---
+
 ## 2026-12-03T20:58:28+08:00 | Create docs/decisions.md
 
 **Action:** create

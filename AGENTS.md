@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-**Version:** 1.2.0
+**Version:** 1.3.0
 **Status:** Active
 **Last updated:** 2026-12-03
 
@@ -168,6 +168,7 @@ Entry format:
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.3.0 | 2026-12-03 | Add commit message format to the writing style | Commit messages are part of the project's writing standard |
 | 1.2.0 | 2026-12-03 | Add the sweep rule, the design and specs rule, and the decision log | New ideas must be checked against all documents; design and specs need a canonical home; document actions need a durable record |
 | 1.1.0 | 2026-12-03 | Move writing standards to docs/writing-style.md; add document workflow | Keep the contract focused on binding rules and make the style guide easier to update |
 | 1.0.0 | 2026-12-03 | Initial contract | First binding version |

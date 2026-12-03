@@ -48,7 +48,46 @@ This is the writing standard for Project Vivarium. It applies to documentation, 
 - Do not add features or complexity that were not requested.
 - Keep error messages clear, specific, and helpful.
 
-## 4. Responses
+## 4. Commit messages
+
+Follow Conventional Commits 1.0.0. One logical change per commit.
+
+Format:
+
+```
+type(scope): subject
+
+body
+```
+
+- **Type:** feat, fix, refactor, perf, docs, test, build, ci, chore, style.
+- **Scope:** optional but preferred. The area touched: auth, db, ui, api, deploy, deps, docs.
+- **Subject:** imperative mood, lowercase, no trailing period, max 72 characters including the type prefix. Name the thing, the action, or the why.
+- **Body:** optional. One blank line after the subject. Wrap at 72 characters. Use it for context the subject cannot carry: what and why, tradeoffs, references.
+- **Atomic commits:** one logical change per commit. Split unrelated changes into separate commits.
+- **No AI signatures:** no Co-Authored-By, no Generated with, no tool attribution lines.
+- **No secrets:** never commit tokens, keys, or credentials.
+
+Examples:
+
+```
+feat(auth): add password reset with 30-minute email links
+fix(api): stop swallowing validation errors on quote create
+docs: add decision log, sweep rule, and design and specs rule
+```
+
+Avoid:
+
+```
+update
+fix bug
+wip
+Refactored authentication logic.
+feat: rewrote everything
+Co-Authored-By: ZCode <...>
+```
+
+## 5. Responses
 
 - Answer the question directly.
 - Start with the answer, not an introduction.
@@ -62,7 +101,7 @@ This is the writing standard for Project Vivarium. It applies to documentation, 
 - When completing a task, say what changed and mention important issues.
 - Do not end every response with a follow-up question or an offer of help.
 
-## 5. Language to avoid
+## 6. Language to avoid
 
 Avoid phrases like:
 
@@ -81,7 +120,7 @@ Avoid phrases like:
 
 Use these words only when they have a genuine and specific purpose.
 
-## 6. Examples
+## 7. Examples
 
 Avoid: "This function leverages a robust validation mechanism to ensure seamless and efficient data processing."
 Prefer: "This function validates the input before processing it."
@@ -92,7 +131,7 @@ Prefer: "Updated the login validation and fixed the error handling."
 Avoid: "Initialize the user variable with the retrieved user object."
 Prefer: no comment if the code is self-explanatory.
 
-## 7. Core principle
+## 8. Core principle
 
 Write only what is necessary. Keep it clear, natural, and useful. The goal is to communicate, not to impress.
 
