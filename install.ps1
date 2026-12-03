@@ -44,15 +44,27 @@ foreach ($dir in @("bin", "config", "cortexes", "data", "logs", "state", "tmp"))
 $TempDir = Join-Path ([System.IO.Path]::GetTempPath()) ("soma-install-" + [System.Guid]::NewGuid().ToString("N"))
 New-Item -ItemType Directory -Force -Path $TempDir | Out-Null
 try {
-  Log "downloading release zip"
+  Log "preparing release zip"
   $ZipPath = Join-Path $TempDir "vivarium.zip"
-  Invoke-WebRequest -Uri $VivariumZipUrl -OutFile $ZipPath -UseBasicParsing
+  if ($env:VIVARIUM_ZIP_PATH) {
+    Copy-Item -Path $env:VIVARIUM_ZIP_PATH -Destination $ZipPath -Force
+  } else {
+    Invoke-WebRequest -Uri $VivariumZipUrl -OutFile $ZipPath -UseBasicParsing
+  }
 
   Log "extracting release zip"
   $ReleaseRoot = Join-Path $TempDir "release"
   Expand-Archive -Path $ZipPath -DestinationPath $ReleaseRoot -Force
-  $ReleaseDir = Get-ChildItem $ReleaseRoot -Directory | Select-Object -First 1
-  if (-not $ReleaseDir) { Fail "could not find the release directory" }
+  $ReleaseDir = $null
+  if (Test-Path (Join-Path $ReleaseRoot "soma")) {
+    $ReleaseDir = Get-Item $ReleaseRoot
+  } else {
+    $TopDirs = @(Get-ChildItem $ReleaseRoot -Directory)
+    if ($TopDirs.Count -eq 1 -and (Test-Path (Join-Path $TopDirs[0].FullName "soma"))) {
+      $ReleaseDir = $TopDirs[0]
+    }
+  }
+  if (-not $ReleaseDir) { Fail "could not find the soma runtime in the release zip" }
 
   Log "copying runtime files"
   foreach ($dir in @("soma", "sdk", "cortexes")) {

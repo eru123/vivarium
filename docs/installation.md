@@ -56,6 +56,28 @@ The data home is a git repository. It tracks the runtime files, the config, the 
 
 After the install, configure a model in `~/.soma-d/config/models.json`. The first supported providers are custom base URLs (Anthropic-compatible), OpenAI chat completions, and OpenAI responses.
 
+## Local test
+
+The one-line install is live now that the repository is public. To test the installer from a local checkout, create a zip of the repo and point the installer at it.
+
+PowerShell:
+
+```powershell
+cd C:\laragon\www\vivarium
+git archive --format=zip --output=vivarium.zip HEAD
+$env:VIVARIUM_ZIP_PATH = "C:\laragon\www\vivarium\vivarium.zip"
+$env:SOMA_HOME = "C:\Users\Jericho\soma-test"
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+macOS or Linux:
+
+```bash
+cd /path/to/vivarium
+git archive --format=zip --output=vivarium.zip HEAD
+VIVARIUM_ZIP_PATH="$PWD/vivarium.zip" SOMA_HOME="$HOME/soma-test" bash install.sh
+```
+
 ## Reinstall
 
 The installer is idempotent. It updates the runtime files, keeps the user data, and commits the new state to the data home's git repository. To reinstall, run the one-line command again.

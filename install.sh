@@ -63,8 +63,12 @@ mkdir -p "$SOMA_HOME/bin" "$SOMA_HOME/config" "$SOMA_HOME/cortexes" \
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
-log "downloading release zip"
-curl -fsSL "$VIVARIUM_ZIP_URL" -o "$TMP_DIR/vivarium.zip"
+log "preparing release zip"
+if [ -n "${VIVARIUM_ZIP_PATH:-}" ]; then
+  cp "$VIVARIUM_ZIP_PATH" "$TMP_DIR/vivarium.zip"
+else
+  curl -fsSL "$VIVARIUM_ZIP_URL" -o "$TMP_DIR/vivarium.zip"
+fi
 
 log "extracting release zip"
 mkdir -p "$TMP_DIR/release"
@@ -74,8 +78,16 @@ else
   bsdtar -xf "$TMP_DIR/vivarium.zip" -C "$TMP_DIR/release"
 fi
 
-RELEASE_DIR="$(find "$TMP_DIR/release" -mindepth 1 -maxdepth 1 -type d | head -n 1)"
-[ -n "$RELEASE_DIR" ] || fail "could not find the release directory"
+RELEASE_DIR=""
+if [ -d "$TMP_DIR/release/soma" ]; then
+  RELEASE_DIR="$TMP_DIR/release"
+else
+  SINGLE_DIR="$(find "$TMP_DIR/release" -mindepth 1 -maxdepth 1 -type d | head -n 1)"
+  if [ -n "$SINGLE_DIR" ] && [ -d "$SINGLE_DIR/soma" ]; then
+    RELEASE_DIR="$SINGLE_DIR"
+  fi
+fi
+[ -n "$RELEASE_DIR" ] || fail "could not find the soma runtime in the release zip"
 
 log "copying runtime files"
 for dir in soma sdk cortexes; do
