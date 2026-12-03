@@ -12,18 +12,20 @@ A fast loop (≈10 Hz, no LLM) owns the body: homeostasis, world interaction, pr
 
 ## Documentation
 
-**Start at [docs/index.md](docs/index.md)** — the table of contents, grouped by purpose, with reading orders for different audiences.
+**Start at [docs/index.md](docs/index.md)**: the table of contents, grouped by purpose, with reading orders for different audiences.
+
+**Binding rules:** [docs/contract.md](docs/contract.md): non-negotiables, updatable rules, and the amendment process.
 
 ## Naming
 
-- **vivarium** — the app, the enclosure, the thing you run.
-- **soma** — the persistent process inside it, the creature.
-- **cortex** — the LLM organ, hot-swappable.
-- **world** — the environment the creature acts on.
-- **homeostat** — the drives, no LLM.
+- **vivarium**: the app, the enclosure, the thing you run.
+- **soma**: the persistent process inside it, the creature.
+- **cortex**: the LLM organ, hot-swappable.
+- **world**: the environment the creature acts on.
+- **homeostat**: the drives, no LLM.
 
 See [docs/naming.md](docs/naming.md).
 
 ## Scope
 
-This is a research project. There is no code, no product, and no claim that the architecture works. The documents distinguish established results from engineering hypotheses and testable predictions — see [docs/evidence.md](docs/evidence.md).
+This is a research project. There is no code, no product, and no claim that the architecture works. The documents distinguish established results from engineering hypotheses and testable predictions. See [docs/evidence.md](docs/evidence.md).

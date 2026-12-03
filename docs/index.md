@@ -1,4 +1,4 @@
-# Project Vivarium — Documentation Index
+# Project Vivarium: Documentation Index
 
 **Status:** Research. No implementation.
 **Last updated:** 2026-12-03
@@ -7,12 +7,20 @@
 
 Start here. This index lists every research document in the project, grouped by purpose, with reading orders for different audiences.
 
+## Governance
+
+| Document | Status | Covers |
+|---|---|---|
+| [contract.md](contract.md) | Active, v1.0.0 | Binding rules: non-negotiables, updatable rules, amendment process, writing standards |
+
+Read the contract before contributing. It defines what the project is and what it refuses to become.
+
 ## Start here
 
-1. **[overview.md](overview.md)** — the project in one page: the problem, the one rule, the research questions, and current status.
-2. **[the-idea.md](the-idea.md)** — the central claim and what follows from it.
-3. **[principles.md](principles.md)** — the twelve design rules and the failure each prevents.
-4. **[architecture.md](architecture.md)** — the two-clock model, its data flow, and staleness handling.
+1. [overview.md](overview.md): the project in one page. The problem, the one rule, the research questions, and current status.
+2. [the-idea.md](the-idea.md): the central claim and what follows from it.
+3. [principles.md](principles.md): the twelve design rules and the failure each prevents.
+4. [architecture.md](architecture.md): the two-clock model, its data flow, and staleness handling.
 
 ## Core
 
@@ -78,3 +86,4 @@ Start here. This index lists every research document in the project, grouped by 
 - Each document opens with a **Status** line: *Core claim*, *Design sketch*, *Research log*, *Chosen direction*, *Unresolved*.
 - Citations are author-year inline, with full entries in [references.md](references.md).
 - Speculative claims are labeled as such; see [evidence.md](evidence.md) for the full mapping.
+- Writing follows Appendix A of [contract.md](contract.md).
