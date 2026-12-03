@@ -41,6 +41,12 @@ Newest first.
 
 | ID | Title | Scope | Status | Link |
 |---|---|---|---|---|
+| 0016 | The shared soma as the integration layer | soma integration | Accepted | [0016-shared-soma-integration-layer.md](0016-shared-soma-integration-layer.md) |
+| 0015 | The six-phase task model | task execution | Accepted | [0015-six-phase-task-model.md](0015-six-phase-task-model.md) |
+| 0014 | The organ lifecycle | cortex lifecycle | Accepted | [0014-organ-lifecycle.md](0014-organ-lifecycle.md) |
+| 0013 | The discovery model and dual-mode exploration | exploration | Accepted | [0013-discovery-model-and-dual-mode-exploration.md](0013-discovery-model-and-dual-mode-exploration.md) |
+| 0012 | The compatibility boundary and repair loop | cortex-world interface | Accepted | [0012-compatibility-boundary-and-repair-loop.md](0012-compatibility-boundary-and-repair-loop.md) |
+| 0011 | The soma-vivarium-world ontology | whole project | Accepted | [0011-soma-vivarium-world-ontology.md](0011-soma-vivarium-world-ontology.md) |
 | 0010 | Architecture Decision Record system | decision logging | Accepted | [0010-adr-system.md](0010-adr-system.md) |
 | 0009 | Binding contract and documentation rules | governance | Accepted | [0009-documentation-contract.md](0009-documentation-contract.md) |
 | 0008 | Vivarium and SOMA naming | vocabulary | Accepted | [0008-naming-and-vocabulary.md](0008-naming-and-vocabulary.md) |

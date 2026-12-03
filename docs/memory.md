@@ -63,6 +63,33 @@ Forgetting is a feature. A creature that remembers everything drowns in noise. T
 - What is never forgotten (survival-critical events, identity-defining facts).
 - What is summarized rather than stored.
 
+## The organ archive
+
+The soma can archive a cortex and its skills. The archive preserves the old organ, not just a summary. The soma can restore it later, or return to a compatible vivarium and reactivate it.
+
+The archive is part of the soma's memory. It holds:
+
+- The deactivated cortex.
+- Its skills and routines.
+- Its compatibility requirements.
+- Its history of successes and failures.
+
+## The shared state
+
+The soma is the integration layer. The shared state holds the task, the pose, the map, the plan, and the sensor readings. The cortexes read and write to it. The homeostat coordinates and detects conflicts.
+
+The shared state is what makes the many cortexes one organism.
+
+## The discovery memory
+
+The soma also stores what it learns about the world's affordances:
+
+- What works.
+- What fails.
+- What is still unknown.
+
+This is the memory behind the discovery model. It is updated every time the soma probes and observes a result.
+
 ## References
 
 McClelland, McNaughton, and O'Reilly (1995); Squire (2004); Park et al. (2023); Shinn et al. (2023). Full entries in [references.md](references.md).

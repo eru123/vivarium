@@ -1,6 +1,7 @@
 # Naming
 
-**Status:** Settled for now.
+- **Status:** Settled for now.
+- **Last updated:** 2026-12-04
 
 ## The naming test
 
@@ -26,26 +27,26 @@ A name for this project should pass four tests:
 
 ## The pick
 
-**Vivarium for the app. SOMA for the process inside it.**
+**Vivarium for the app. SOMA for the life inside it.**
 
-That pairing is the honest one: the app you install is the enclosure, the homeostat, the clocks, the memory, the body. The thing that persists inside it is *soma*. You are not building a person; you are building the conditions under which something might persist.
+The vivarium is the app, the container, the body. It uses the soma. The soma is the life, the processor, the soul, the unity of the cortexes. The world is the platform. The homeostat is the self-regulating core.
 
 ## The vocabulary at every scale
 
 ```
-vivarium          # the app / the enclosure
-  soma            # the persistent process (the creature)
-    cortex        # the LLM organ, hot-swappable
-    world         # the environment it acts on
-    homeostat     # the drives, no LLM
-    episodic / consolidation
+world             # the platform / the environment
+  vivarium        # the app / the container / the body
+    soma          # the life / the processor / the soul
+      cortex      # an organ (the LLM is one of many)
+      cortex      # another organ (log reader, file writer, ...)
+      homeostat   # the self-regulating core
 ```
 
 `vivarium up`, `vivarium status`, `soma --tick-rate 10`. And when it ends: "soma exited at 04:12, budget exhausted." Real sentence.
 
 ## The name to avoid
 
-Do not call it anything with -AI, Assistant, Buddy, Friend, or Mind. Those names do work you do not want done. They pre-answer the question you are trying to ask. If you name it "Mind," you have decided the hard problem by fiat, in a config file, before the thing ever ran.
+Do not call it anything with -AI, Assistant, Buddy, Friend, or Mind. Those names do work you do not want done. They pre-answer the question you are building in order to ask. If you name it "Mind," you have decided the hard problem by fiat, in a config file, before the thing ever ran.
 
 **Name the enclosure. Let the thing inside earn whatever it gets called.**
 

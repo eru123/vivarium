@@ -60,6 +60,18 @@ The fast loop validates every incoming intention:
 
 Invalid intentions are rejected and logged.
 
+## Multi-cortex coordination
+
+The action contract is not only between the slow loop and the fast loop. It is between every cortex and the soma and world.
+
+- Each cortex declares what it needs: platform, APIs, protocols, resources.
+- The soma discovers what the world provides: files, processes, permissions, services.
+- The contract mediates: a cortex can only act where its requirements match the world's affordances.
+- The contract is modality-agnostic. A log reader, a file writer, and a chat cortex all use the same contract. No cortex is privileged.
+- The safety barrier applies to every cortex. A cortex cannot take an irreversible action without a grant.
+
+This is the joint where the soma's many organs become one organism.
+
 ## Non-retrofittable
 
 The action contract is the one part of the system that cannot be easily changed later. It shapes the fast loop, the slow loop, the trace, and the memory design. Build it first.

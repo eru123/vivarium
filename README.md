@@ -2,29 +2,31 @@
 
 **Status:** Pure research. No implementation.
 
-> The LLM must not be the creature. It must be an organ inside a creature that runs without it.
+> The soma is the life. The vivarium is the body. The world is the platform. The homeostat is the wisdom.
 
-Project Vivarium is a research project on **process-owned continuity** for LLM-based creatures. The central claim is that a language model should be a swappable organ inside a persistent process, not the process itself. The project asks what architecture follows from that claim, what it would take to build it, and what evidence supports or threatens it.
+Project Vivarium is a research project on giving life to an AI by building an organism, not an agent. The soma is the life and the unity of the cortexes. The vivarium is the app that uses it. The world is the platform that shapes it. The homeostat is the self-regulating core that maintains stability, allocates the organs, repairs the soma, and explores by need and curiosity.
 
 ## The architecture in one breath
 
-A fast loop (≈10 Hz, no LLM) owns the body: homeostasis, world interaction, prediction error, and episodic memory. A slow loop (LLM, event-triggered) owns deliberation: it receives a versioned snapshot of "the moment," returns an intention, and the fast loop translates that into an action queue. The creature keeps living between calls; the cortex is consulted, not in charge of the pulse.
+The soma contains many cortexes (organs) and one homeostat. The cortexes share information through the soma and work as one organism. The vivarium is the app that provides the interface. The world is the platform that defines what is possible. The soma discovers the world's affordances, repairs incompatible cortexes, and operates in six phases: wake up, stand up, localize, orient, plan, execute.
 
 ## Documentation
 
 **Start at [docs/index.md](docs/index.md)**: the table of contents, grouped by purpose, with reading orders for different audiences.
 
+**The theory:** [docs/theory.md](docs/theory.md) is the central document. Start there.
+
 **Binding rules:** [AGENTS.md](AGENTS.md): non-negotiables, updatable rules, and the amendment process.
 
 ## Naming
 
-- **vivarium**: the app, the enclosure, the thing you run.
-- **soma**: the persistent process inside it, the creature.
-- **cortex**: the LLM organ, hot-swappable.
-- **world**: the environment the creature acts on.
-- **homeostat**: the drives, no LLM.
+- **vivarium**: the app, the container, the body. It uses the soma.
+- **soma**: the life, the processor, the soul. The unity of the cortexes.
+- **cortex**: an organ inside the soma. Each is dedicated to a purpose. The LLM is one cortex among many.
+- **world**: the platform, the environment. It defines what is possible.
+- **homeostat**: the self-regulating core. It maintains stability, allocates the organs, provides muscle memory and fast judgment, and repairs the soma.
 
-See [docs/naming.md](docs/naming.md).
+See [docs/ontology.md](docs/ontology.md) and [docs/naming.md](docs/naming.md).
 
 ## Scope
 

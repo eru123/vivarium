@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-- **Version:** 1.5.0
+- **Version:** 1.6.0
 - **Status:** Active
 - **Last updated:** 2026-12-03
 
@@ -26,7 +26,7 @@ Every document records what was decided, why, where it applies, and when. A deci
 
 These rules define Project Vivarium. They cannot be traded away for convenience, speed, or features. Changing one requires the amendment process in section 5.
 
-1. **The organ rule.** The LLM is an organ, not the creature. Continuity lives in the process. If the model becomes the creature, this is a different project.
+1. **The organ rule.** The LLM is an organ, not the creature. Continuity lives in the soma, the unity of the cortexes. If the model becomes the creature, this is a different project. In the current model, the soma is the unity of the cortexes, and the LLM is one cortex among many. See [docs/ontology.md](docs/ontology.md).
 2. **No blocking.** The fast loop never waits on the slow loop. The creature keeps living between model calls.
 3. **Explicit action contract.** The slow loop emits typed, validatable intentions tagged to a world version. The fast loop validates them before execution.
 4. **Auditable shaping.** Every force that biases action is logged with its inputs. This includes vetoes, salience gates, threshold changes, engagement weights, and routine compilations. An unauditable force is a bug.
@@ -50,7 +50,7 @@ These rules can change without changing what the project is. Changes follow the 
 - Document structure and formatting.
 - The writing style specifics in `docs/writing-style.md`.
 - The design and spec location in section 8.
-- The decision log format in section 9.
+- The decision record format in section 9.
 
 ## 5. Amendment process
 
@@ -58,7 +58,7 @@ These rules can change without changing what the project is. Changes follow the 
 2. Record the reason: what changed, why, and what evidence or experience supports it.
 3. Update the affected documents in `docs/`. Do not leave the old decision in place without a note.
 4. Bump the contract version. A non-negotiable change bumps the major version. An updatable rule change bumps the minor version. A clarification bumps the patch version.
-5. Record the change in the version history and in `docs/decisions.md`.
+5. Record the change in the version history and in `docs/decisions/`.
 
 A non-negotiable can be replaced, but not silently. The old clause stays in the history with the reason it was replaced.
 
@@ -94,7 +94,7 @@ When: the date and the contract version.
 
 When a new idea, suggestion, or addition arrives, do not write immediately. First traverse every document in `docs/` and check whether the new input requires an update, change, or deletion anywhere.
 
-Record the sweep in `docs/decisions.md`: what you checked, what you changed, and what you left alone. Then write.
+Record the sweep in the relevant ADR: what you checked, what you changed, and what you left alone. Then write.
 
 This rule exists so the knowledge base stays coherent. A new idea that contradicts an old document is not a new idea until the contradiction is resolved.
 
@@ -137,7 +137,7 @@ Do not add a document for a transient note, an unresolved question that belongs 
 
 Designs and specs must be documented. The canonical document is `docs/architecture.md`. It already exists and holds the design. Do not create separate `docs/specs.md` or `docs/design.md` unless a decision log entry says so.
 
-No tech stack or implementation has been chosen yet. When one is, record the decision in `docs/decisions.md` and update `docs/architecture.md`.
+No tech stack or implementation has been chosen yet. When one is, record the decision in `docs/decisions/` and update `docs/architecture.md`.
 
 When a design or spec is replaced, create a new decision record, mark the old record Superseded, remove the old content from the document, and add the new content. The old record stays in `docs/decisions/` with the reason it was replaced.
 
@@ -180,6 +180,7 @@ Use the template in `docs/decisions/TEMPLATE.md`.
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.6.0 | 2026-12-04 | Adopt the soma-vivarium-world ontology; add the theory, task model, repair loop, and exploration policy | The ontology expanded; the docs need to reflect the five-part model |
 | 1.5.0 | 2026-12-03 | Add How to the decision record template | A decision without an implementation path is incomplete |
 | 1.4.0 | 2026-12-03 | Replace the single-file decision log with an ADR system | The project needs searchable, linked decision records that scale |
 | 1.3.0 | 2026-12-03 | Add commit message format to the writing style | Commit messages are part of the project's writing standard |

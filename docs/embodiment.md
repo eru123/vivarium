@@ -1,6 +1,15 @@
-# Embodiment: A Virtual Pet on a Real Machine
+# Embodiment: The Vivarium as App
 
-**Status:** Chosen direction. See [open-questions.md](open-questions.md) for the remaining fork.
+- **Status:** Chosen direction.
+- **Last updated:** 2026-12-04
+
+## The layering
+
+- **World:** the platform, the environment. It defines what is possible.
+- **Vivarium:** the app, the container, the body. It uses the soma.
+- **Soma:** the life, the processor, the soul. It contains the cortexes and the homeostat.
+
+The vivarium is not the platform. The world is the platform. The vivarium is the app that runs on the world and uses the soma.
 
 ## The options considered
 
@@ -8,45 +17,45 @@
 |---|---|---|
 | Game NPC | Richest world; fast iteration | Every stake is simulated, including death |
 | Robot | Most honest embodiment | Worst iteration loop; hardware dominates |
-| Software agent | Already exists | That is just a conventional agent; no creature |
-| Virtual pet on a real machine | Real stakes; fast iteration; real human relationship | Thin world; social channel carries most interest |
+| Software agent | Already exists | That is just a conventional agent; no organism |
+| Desktop or server app | Real stakes; fast iteration; real human relationship | Thin world; social channel carries most interest |
 
 ## The choice
 
-**A virtual pet that lives on a real machine.**
+**The vivarium is a desktop or server app.**
 
 - **The world is the computer:** real files, real processes, real disk, real network, real budget.
 - **The stakes are real:** the process can be killed, the budget can run out, resources can be exhausted. Not simulated death.
 - **Iteration is fast:** no hardware, no render loop, no physics engine.
-- **The human relationship is real:** which is the only part of "life" that can be verified from outside.
+- **The human relationship is real:** which is the only part of "life" that can actually be verified from outside.
 
-It also makes the name literal: *vivarium* is the enclosure, and the enclosure is the machine. The creature lives in a terrarium made of your actual computer.
+The robot is an analogy, not the target. The two-wheel robot in [task-model.md](task-model.md) is a way to test the architecture. The real target is a desktop or server app.
 
 ## The cost of a thin world
 
-A thin world means the **social channel** carries most of the interest. The creature has to be worth talking to between LLM calls. This is not a bug; it is the forcing function for [principle 4](principles.md): the character must be expressible without language. A rich environment would let the creature hide behind simulation; a thin world forces the character to live in behavior.
+A thin world means the **social channel** carries most of the interest. The soma has to be worth talking to between cortex calls. This is not a bug; it is the forcing function for the character principle: the character must be expressible without language. A rich environment would let the soma hide behind simulation; a thin world forces the character to live in behavior.
 
-## The enclosure as permission boundary
+## The permission boundary
 
-The creature acts freely inside the vivarium:
+The soma acts freely inside the vivarium:
 
 - Its own directory.
 - Its own processes.
 - Its own budget.
 
-Acting on anything outside requires an explicit capability grant. This gives a ladder:
+Acting outside requires an explicit grant. This gives a ladder:
 
-1. **Observe.** The creature exists and reports.
-2. **Converse.** The human talks to it.
-3. **Act inside.** It manipulates its own resources.
-4. **Act outside.** It acts on the human's behalf, with grants.
+1. **Sense.** The soma perceives the world through whatever organs it has.
+2. **Express.** The soma acts on the world through whatever organs it has.
+3. **Act inside the vivarium.** It manipulates its own resources.
+4. **Act outside the vivarium.** It acts on the human's behalf, with grants.
 
-For v1, build the first three rungs. "Act on your behalf" is a much bigger surface (side effects, confirmation, rollback) and should not be in the first build. But because the permission boundary *is* the enclosure boundary, you do not re-architect when you add it; you grant capabilities.
+The "converse" rung is one case of sense and express, when a chat cortex is present. It is not the default and not the measure of the organism.
 
 ## The human's role
 
-The human is in the loop **per-goal by default**, not per-action. They grant the goal; the creature chooses the actions. This is the operational answer to the "observe vs. act on your behalf" question.
+The human is the creator and the grantor, not the default chat partner. The human designs the vivarium, grants the soma access, and can teach it skills. The human is in the loop **per-goal by default**, not per-action.
 
 ## References
 
-Grand (2000); Langton (1989); Varela, Thompson, and Rosch (1991); Weizenbaum (1966); Horton and Wohl (1956). Full entries in [references.md](references.md).
+Grand (2000); Langton (1989); Varela, Thompson, and Rosch (1991); Weizenbaum (1966); Horton and Wohl (1956); Gibson (1979). Full entries in [references.md](references.md).

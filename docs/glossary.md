@@ -1,27 +1,37 @@
 # Glossary
 
-**Status:** Living document.
+- **Status:** Living document.
+- **Last updated:** 2026-12-04
 
-- **Action contract:** The typed, validatable interface between the slow loop's intentions and the fast loop's execution.
+- **Action contract:** The typed, validatable interface between the cortexes and the soma and world.
 - **Action queue:** The first-class object holding pending actions, with TTLs, invalidation conditions, and world versions.
-- **Cortex:** The LLM organ. Hot-swappable. Responsible for goals, novelty handling, teaching, and reflection.
-- **Compilation:** The process by which repeated deliberate intentions become procedural routines that run without the cortex.
-- **Decompilation:** The process by which a failing routine is escalated back to the cortex.
+- **Affordance:** What the world offers the soma: what it can access or use.
+- **Archive:** The storage for deactivated cortexes and their skills.
+- **Compatibility boundary:** The interface between a cortex and the world. Discovered by the soma, not declared by the vivarium.
+- **Compilation:** The process by which repeated behavior becomes a fast routine that runs without deliberation.
+- **Cortex:** An organ inside the soma. Each is dedicated to a purpose. The cortexes are plural and heterogeneous. The LLM is one cortex among many.
+- **Curiosity-driven exploration:** Exploration triggered by novelty when nothing is wrong.
+- **Decompilation:** The process by which a failing routine is escalated back to deliberation.
+- **Discovery:** The soma's process of probing the world and building a model of its affordances.
 - **Drive:** A homeostatic variable with a bound; behavior is the maintenance of the bound.
-- **Enclosure:** The vivarium; the permission boundary between the creature's resources and the human's.
+- **Enclosure:** The vivarium; the app or container.
 - **Episodic memory:** Records of what happened, when, with what salience.
-- **Fast loop:** The ≈10 Hz loop that owns the body: homeostasis, world interaction, prediction error, episodic memory.
-- **Homeostat:** The drive system; the survival authority.
+- **Fast loop:** The homeostat's background process; the ≈10 Hz loop that maintains stability.
+- **Homeostat:** The self-regulating core of the soma. It maintains stability, allocates the cortexes, provides muscle memory and fast judgment, runs the behind-the-back thinking, and repairs the soma.
 - **Instinct:** An unlearned, drive-linked behavior; one of the expressive primitives.
-- **The moment:** The versioned snapshot of drives, salient events, goals, and memories that the cortex receives.
+- **Need-driven exploration:** Exploration triggered by a failing cortex or an unmet drive.
+- **Organ lifecycle:** Create, activate, archive, restore, replace.
 - **Procedural memory:** Compiled routines with trigger conditions and expected outcomes.
-- **Reflex:** A fixed, unlearned stimulus→action; survival-critical; preempts the queue.
-- **Salience gate:** The filter that decides whether a surprise is worth a cortex call.
+- **Reflex:** A fixed, unlearned stimulus-action; survival-critical; preempts the queue.
+- **Repair loop:** Detect, diagnose, isolate, replace, test, learn.
+- **Salience gate:** The filter that decides whether a surprise is worth attention.
 - **Semantic memory:** Consolidated knowledge about what is true.
-- **Slow loop:** The LLM-driven loop that owns deliberation.
-- **Soma:** The persistent process; the creature.
-- **Trace:** The log of every slow-loop call: trigger reason, moment, intention, actions, version, cost.
+- **Shared soma:** The shared workspace that integrates the cortexes. The soma is the integration layer.
+- **Slow loop:** A cortex's deliberation loop. It is not the whole soma.
+- **Soma:** The life, the processor, the soul. The unity of the cortexes. Portable, replaceable, and able to come pre-made with personality, memory, experiences, and skills.
+- **Task model:** The six phases: wake up, stand up, localize, orient, plan, execute.
+- **Trace:** The log of every slow-loop call and repair: trigger reason, moment, intention, actions, version, cost.
 - **Veto:** The homeostat's power to reject a cortex proposal that threatens survival-critical variables. Logged.
-- **Vivarium:** The app/enclosure; the thing you run.
-- **World:** The environment the creature acts on.
+- **Vivarium:** The app, the container, the body. It uses the soma. It is dead without the soma.
+- **World:** The platform, the environment. It defines what is possible and shapes the cortex, the soma, and the vivarium.
 - **World version:** A monotonically increasing identifier for the state of the world at a point in time.

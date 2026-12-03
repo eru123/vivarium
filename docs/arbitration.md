@@ -39,6 +39,21 @@ The veto is one instance of a general rule: **anything that biases action is log
 
 Unauditable shaping forces are indistinguishable from bugs until they are expensive.
 
+## The repair supervisor
+
+The homeostat is also the repair supervisor. When a cortex is incompatible with the world, the homeostat detects the errors, the soma diagnoses the cortex, and the repair loop takes over:
+
+1. Detect.
+2. Diagnose.
+3. Isolate.
+4. Replace.
+5. Test.
+6. Learn.
+
+See [repair-loop.md](repair-loop.md).
+
+The arbitration rule still holds during repair. Reflexes preempt. Survival-critical instincts preempt non-critical cortex intentions. The homeostat can veto any proposal that threatens survival. The repair loop must not become an unaccountable power: every isolation, replacement, and restoration is logged.
+
 ## Failure semantics per tier
 
 | Event | Meaning | Response |

@@ -62,6 +62,19 @@ The creature has a budget: tokens, calls, wall-clock. The trigger policy is the 
 - Every background process.
 - Every failed network call that is expected noise.
 
+## The dual-mode exploration
+
+The trigger policy also governs exploration. There are two modes:
+
+- **Need-driven exploration.** When a cortex is failing or a drive is unmet, the soma explores to fix the problem. It is urgent, focused, and error-driven. It takes priority.
+- **Curiosity-driven exploration.** When nothing is wrong, the soma explores to discover unknown things. It is free, open-ended, and novelty-driven. It is allowed only in a stable state.
+
+**Transition rule:** need overrides curiosity. When a cortex fails, curiosity pauses and repair takes priority. When repair succeeds, curiosity resumes.
+
+**Safety:** both modes are bounded. The soma must not destroy its body or its world. Curiosity probes with reversible, low-cost actions first.
+
+See [exploration-policy.md](exploration-policy.md) for the full policy.
+
 ## References
 
 Ashby (1952); Friston (2010); Itti and Baldi (2009); Oudeyer and Kaplan (2007); Schmidhuber (2010); Berlyne (1960). Full entries in [references.md](references.md).

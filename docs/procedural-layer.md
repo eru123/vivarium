@@ -53,6 +53,18 @@ This bidirectional flow is how deliberate behavior becomes character, and how ch
 - **v1:** hand-coded reflexes and instincts. This gives the character-without-language property immediately.
 - **v2:** procedural learning. The compilation mechanism is the most dangerous thing to build early. A bad routine compiler produces confident wrong behavior at high frequency.
 
+## The organ lifecycle
+
+The procedural tier is part of a larger organ lifecycle:
+
+- **Create.** The soma grows or installs a new cortex.
+- **Activate.** The cortex starts working.
+- **Archive.** The soma deactivates the cortex and stores it.
+- **Restore.** The soma reactivates an archived cortex.
+- **Replace.** The soma archives the old cortex and activates a new one.
+
+Muscle memory is part of the homeostat. Compilation turns repeated behavior into a fast routine. Decompilation turns a failing routine back into deliberate behavior. The organ lifecycle is how the soma adapts to a new body or a new world.
+
 ## The observable test
 
 Cortex calls per unit of behavior should decline over time while competence rises. If the ratio stays flat as the creature develops, the procedural tier is not doing its job. The creature is still thinking its way through things it should have absorbed.
