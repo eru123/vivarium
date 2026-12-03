@@ -29,6 +29,18 @@ Open sub-questions:
 - How does the soma handle a child cortex that crashes?
 - How does the soma handle a vivarium that disconnects?
 
+## The vivarium dependency and one-to-many
+
+A soma exists only while it has at least one vivarium. A single soma can serve multiple vivariums.
+
+Open sub-questions:
+
+- How does one soma serve multiple vivariums without mixing data?
+- How is the shared state partitioned per vivarium?
+- What happens when one vivarium disconnects but others remain?
+- How does the soma save its state on the last disconnect?
+- What happens if the save fails?
+
 ## What is the shared state representation?
 
 The soma is the integration layer. The cortexes share information through it. But what is the representation? Is it a blackboard, a tuple space, a key-value store, an event log, a graph? How do the cortexes read and write without stepping on each other? How does the homeostat resolve conflicts?

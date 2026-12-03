@@ -11,7 +11,7 @@ The task model is not a thought experiment. It is the operational theory of the 
 
 ## The boot sequence
 
-The soma boots with a configuration that states its purpose. It loads its data home. Then it goes through the six phases below. The phases are the boot sequence in action: wake up, stand up, localize, orient, plan, execute.
+The soma boots when a vivarium connects. It loads its configuration and its data home. Then it goes through the six phases below. The phases are the boot sequence in action: wake up, stand up, localize, orient, plan, execute. When the last vivarium disconnects, the soma saves its state and terminates.
 
 ## The six phases
 

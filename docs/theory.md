@@ -25,6 +25,7 @@ The life is the soma. The body is the vivarium. The organs are the cortexes. The
 4. **The soma repairs itself.** When a cortex is incompatible with the world, the soma detects the errors, archives or replaces the cortex, and learns.
 5. **The soma explores by need and by curiosity.** Need drives exploration when something fails. Curiosity drives it when nothing is wrong. Both are bounded by a hard safety constraint: do not destroy the body or the world.
 6. **The soma operates in phases.** Wake up, stand up, localize, orient, plan, execute. This is the task model.
+7. **The soma is purpose-bound.** It exists only while it has at least one vivarium. A soma without a vivarium is killed. A single soma can serve multiple vivariums.
 
 ## The relationships
 

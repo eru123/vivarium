@@ -20,9 +20,21 @@ The soma is the main process for all cortexes. It can spawn processes for cortex
 
 **Embedded.** The vivarium is the parent of the soma. The soma runs as a child process of the app. The SDK uses local IPC: pipes, Unix sockets, shared memory, or a local HTTP endpoint.
 
-**Standalone.** The soma runs independently, as a service or in a container. The vivarium connects to it. The SDK uses a network API: HTTP, gRPC, or WebSocket.
+**Standalone.** The soma runs independently, as a service or in a container. The vivarium connects to it. The SDK uses a network API: HTTP, gRPC, or WebSocket. The soma still needs at least one vivarium; without one, it terminates.
 
-The soma does not care which mode it is in. It boots, discovers the world, and runs. The SDK abstracts the transport.
+## The vivarium dependency
+
+A soma exists only while it has at least one vivarium. A soma without a vivarium has no purpose, so it is killed the moment the last vivarium disconnects.
+
+A single soma can serve multiple vivariums. This is unusual, but it is allowed. The soma is the ops team; the vivariums are the apps it serves. The soma's shared state must keep a per-vivarium namespace so the cortexes do not mix data between apps.
+
+The lifecycle:
+
+- **Vivarium connects.** The soma spawns (or a soma is assigned), loads its data home, and starts serving.
+- **Vivarium disconnects.** If other vivariums remain, the soma keeps serving. If it was the last vivarium, the soma saves its state to the data home and terminates.
+- **No vivarium.** The soma does not run. There is no idle soma.
+
+The data home is the persistent artifact. The soma process is ephemeral. The data home survives the soma's death; a new soma is spawned when a vivarium connects again.
 
 ## The lifecycle
 

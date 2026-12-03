@@ -38,6 +38,8 @@ There are two deployment modes:
 
 The soma owns its data home. The data home is the unit of portability: run the soma in an isolated world, export the data home, import it into the live world, and the soma adapts.
 
+A soma exists only while it has at least one vivarium. When the last vivarium disconnects, the soma saves its state and terminates. A single soma can serve multiple vivariums; the shared state keeps a per-vivarium namespace.
+
 ## The soma as the integration layer
 
 The soma is the shared workspace. The cortexes are the specialists. The homeostat is the control shell.

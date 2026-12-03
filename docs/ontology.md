@@ -95,6 +95,14 @@ vivarium (optional parent)
 
 The soma owns its cortexes and its data home. If a cortex crashes, the soma restarts or replaces it. If the soma dies, its cortexes die with it, but the data home survives.
 
+## The vivarium dependency
+
+A soma exists only while it has at least one vivarium. A soma without a vivarium has no purpose, so it is killed the moment the last vivarium disconnects.
+
+A single soma can serve multiple vivariums. The soma's shared state must keep a per-vivarium namespace so the cortexes do not mix data between apps.
+
+The data home is the persistent artifact. The soma process is ephemeral. The data home survives the soma's death; a new soma is spawned when a vivarium connects again.
+
 ## The examples
 
 - **The gun.** The gun is the vivarium; the reactor is the soma. The gun cannot do anything without the reactor. The reactor is the power and the life.

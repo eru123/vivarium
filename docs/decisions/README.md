@@ -41,6 +41,7 @@ Newest first.
 
 | ID | Title | Scope | Status | Link |
 |---|---|---|---|---|
+| 0018 | The vivarium dependency and the one-to-many relationship | soma lifecycle | Accepted | [0018-vivarium-dependency-and-one-to-many.md](0018-vivarium-dependency-and-one-to-many.md) |
 | 0017 | The process model | process architecture, deployment | Accepted | [0017-process-model.md](0017-process-model.md) |
 | 0016 | The shared soma as the integration layer | soma integration | Accepted | [0016-shared-soma-integration-layer.md](0016-shared-soma-integration-layer.md) |
 | 0015 | The six-phase task model | task execution | Accepted | [0015-six-phase-task-model.md](0015-six-phase-task-model.md) |
