@@ -1,6 +1,6 @@
 # Project Vivarium: Binding Contract
 
-- **Version:** 1.4.0
+- **Version:** 1.5.0
 - **Status:** Active
 - **Last updated:** 2026-12-03
 
@@ -81,9 +81,12 @@ Use this shape for any decision that changes the design:
 ```
 What: the decision.
 Why: the reason and the evidence.
+How: the approach or the constraints for implementing it.
 Where: the documents or code it affects.
 When: the date and the contract version.
 ```
+
+"How" is not a full implementation plan. It records the chosen approach and the constraints future work must respect. The ADR template calls this "Implementation notes".
 
 ## 7. Adding and writing documents
 
@@ -177,6 +180,7 @@ Use the template in `docs/decisions/TEMPLATE.md`.
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 1.5.0 | 2026-12-03 | Add How to the decision record template | A decision without an implementation path is incomplete |
 | 1.4.0 | 2026-12-03 | Replace the single-file decision log with an ADR system | The project needs searchable, linked decision records that scale |
 | 1.3.0 | 2026-12-03 | Add commit message format to the writing style | Commit messages are part of the project's writing standard |
 | 1.2.0 | 2026-12-03 | Add the sweep rule, the design and specs rule, and the decision log | New ideas must be checked against all documents; design and specs need a canonical home; document actions need a durable record |

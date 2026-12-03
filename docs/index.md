@@ -11,7 +11,7 @@ Start here. This index lists every research document in the project, grouped by 
 
 | Document | Status | Covers |
 |---|---|---|
-| [AGENTS.md](../AGENTS.md) | Active, v1.4.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
+| [AGENTS.md](../AGENTS.md) | Active, v1.5.0 | Binding rules: non-negotiables, updatable rules, amendment process, documentation workflow |
 | [decisions/](decisions/) | Active | Architecture Decision Records: index, template, one file per decision |
 
 Read the contract before contributing. It defines what the project is and what it refuses to become.
