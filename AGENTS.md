@@ -4,6 +4,8 @@
 **Status:** Active
 **Last updated:** 2026-12-03
 
+This file is the binding contract for Project Vivarium. Read it before doing anything in this repository.
+
 ## 1. What this contract is
 
 This contract is the set of rules Project Vivarium follows. Some rules are non-negotiable. They define the project. If one changes, the project becomes something else. Other rules are updatable. They can change when evidence or experience shows they should.

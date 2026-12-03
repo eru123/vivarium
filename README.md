@@ -14,7 +14,7 @@ A fast loop (≈10 Hz, no LLM) owns the body: homeostasis, world interaction, pr
 
 **Start at [docs/index.md](docs/index.md)**: the table of contents, grouped by purpose, with reading orders for different audiences.
 
-**Binding rules:** [docs/contract.md](docs/contract.md): non-negotiables, updatable rules, and the amendment process.
+**Binding rules:** [AGENTS.md](AGENTS.md): non-negotiables, updatable rules, and the amendment process.
 
 ## Naming
 
