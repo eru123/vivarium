@@ -18,7 +18,7 @@
 - **The world is the computer:** real files, real processes, real disk, real network, real budget.
 - **The stakes are real:** the process can be killed, the budget can run out, resources can be exhausted. Not simulated death.
 - **Iteration is fast:** no hardware, no render loop, no physics engine.
-- **The human relationship is real:** which is the only part of "life" that can actually be verified from outside.
+- **The human relationship is real:** which is the only part of "life" that can be verified from outside.
 
 It also makes the name literal: *vivarium* is the enclosure, and the enclosure is the machine. The creature lives in a terrarium made of your actual computer.
 
@@ -36,12 +36,12 @@ The creature acts freely inside the vivarium:
 
 Acting on anything outside requires an explicit capability grant. This gives a ladder:
 
-1. **Observe** — the creature exists and reports.
-2. **Converse** — the human talks to it.
-3. **Act inside** — it manipulates its own resources.
-4. **Act outside** — it acts on the human's behalf, with grants.
+1. **Observe.** The creature exists and reports.
+2. **Converse.** The human talks to it.
+3. **Act inside.** It manipulates its own resources.
+4. **Act outside.** It acts on the human's behalf, with grants.
 
-For v1, build the first three rungs. "Act on your behalf" is a much bigger surface — side effects, confirmation, rollback — and should not be in the first build. But because the permission boundary *is* the enclosure boundary, you do not re-architect when you add it; you grant capabilities.
+For v1, build the first three rungs. "Act on your behalf" is a much bigger surface (side effects, confirmation, rollback) and should not be in the first build. But because the permission boundary *is* the enclosure boundary, you do not re-architect when you add it; you grant capabilities.
 
 ## The human's role
 

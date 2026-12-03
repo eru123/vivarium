@@ -5,7 +5,7 @@
 
 ## Summary
 
-Project Vivarium explores a single architectural claim: a large language model should be an organ inside a persistent process, not the process itself. The process — not the model — carries the creature's continuity. From that claim follows a two-clock architecture: a fast loop that owns the body and a slow loop that owns deliberation, coupled by an explicit action contract and a versioned snapshot of the world.
+Project Vivarium explores a single architectural claim: a large language model should be an organ inside a persistent process, not the process itself. The process, not the model, carries the creature's continuity. From that claim follows a two-clock architecture: a fast loop that owns the body and a slow loop that owns deliberation, coupled by an explicit action contract and a versioned snapshot of the world.
 
 ## The problem
 
@@ -20,7 +20,7 @@ Vivarium asks the opposite question: what if the process is the creature and the
 ## Research questions
 
 1. **Continuity:** What state must the process carry for the creature to persist across model calls, model swaps, and failures?
-2. **Character:** Can a creature express character without language — that is, in the fast loop alone?
+2. **Character:** Can a creature express character without language, that is, in the fast loop alone?
 3. **Interface:** What is the minimal robust contract between deliberation (LLM) and execution (fast loop)?
 4. **Triggers:** When should the cortex be consulted, and what should trigger a call?
 5. **Learning:** Can deliberate behavior be compiled into procedural skill, and does that reduce dependence on the cortex over time?

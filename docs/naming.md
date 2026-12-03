@@ -28,7 +28,7 @@ A name for this project should pass four tests:
 
 **Vivarium for the app. SOMA for the process inside it.**
 
-That pairing is the honest one: the app you install is the enclosure — the homeostat, the clocks, the memory, the body. The thing that persists inside it is *soma*. You are not building a person; you are building the conditions under which something might persist.
+That pairing is the honest one: the app you install is the enclosure, the homeostat, the clocks, the memory, the body. The thing that persists inside it is *soma*. You are not building a person; you are building the conditions under which something might persist.
 
 ## The vocabulary at every scale
 
@@ -45,7 +45,7 @@ vivarium          # the app / the enclosure
 
 ## The name to avoid
 
-Do not call it anything with -AI, Assistant, Buddy, Friend, or Mind. Those names do work you do not want done — they pre-answer the question you are building in order to ask. If you name it "Mind," you have decided the hard problem by fiat, in a config file, before the thing ever ran.
+Do not call it anything with -AI, Assistant, Buddy, Friend, or Mind. Those names do work you do not want done. They pre-answer the question you are trying to ask. If you name it "Mind," you have decided the hard problem by fiat, in a config file, before the thing ever ran.
 
 **Name the enclosure. Let the thing inside earn whatever it gets called.**
 

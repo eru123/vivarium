@@ -24,7 +24,7 @@ When the cortex is unavailable:
 2. **Instincts** keep working.
 3. **Procedural routines** keep working (they were compiled to run without it).
 4. **New deliberation** stops; the creature runs on its existing repertoire.
-5. The human is notified that the creature is "thinking less" — not that it is dead.
+5. The human is notified that the creature is "thinking less", not that it is dead.
 
 ## Budget exhaustion
 

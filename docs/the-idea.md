@@ -6,7 +6,7 @@
 
 The LLM must not be the creature. It must be an organ inside a creature that runs without it.
 
-Stated more precisely: the persistence, identity, and continuity of an artificial creature should live in a process that runs continuously and can operate without the language model. The language model is consulted for deliberation — goal selection, novelty handling, planning, reflection — but it is not the seat of the creature's existence.
+Stated more precisely: the persistence, identity, and continuity of an artificial creature should live in a process that runs continuously and can operate without the language model. The language model is consulted for deliberation (goal selection, novelty handling, planning, reflection), but it is not the seat of the creature's existence.
 
 ## Why "organ" and not "creature"
 
@@ -23,7 +23,7 @@ The organ framing deliberately accepts the model's limitations and routes around
 
 ## Aliveness as a property of process
 
-The design treats "aliveness" — the quality of continuing to exist and behave between interactions — as a property of the process, not the model. A process that ticks at 10 Hz, maintains homeostatic state, writes episodic memory, and responds to the world is doing the thing that makes a creature seem alive. The model adds deliberation on top of that; it does not supply the continuity.
+The design treats "aliveness", the quality of continuing to exist and behave between interactions, as a property of the process, not the model. A process that ticks at 10 Hz, maintains homeostatic state, writes episodic memory, and responds to the world is doing the thing that makes a creature seem alive. The model adds deliberation on top of that; it does not supply the continuity.
 
 This is the central wager of the project. It is an engineering hypothesis, not an established result. It could be wrong: it may turn out that the reactive process without the model is too thin to read as a character, or that the model's contributions are so load-bearing that the creature is only interesting when the model is speaking. The test is in [open-questions.md](open-questions.md).
 
@@ -34,7 +34,7 @@ If the claim is taken seriously, several things follow:
 1. **Two clocks.** A fast loop without the LLM, and a slow loop with it. The clocks have different rates, different failure modes, and different costs.
 2. **An explicit action contract.** The slow loop's output must be translated into something the fast loop can validate and execute. This interface is the most important joint in the system.
 3. **Versioned context.** The slow loop receives a snapshot of the world; by the time it returns an intention, the world has moved. Intentions must be tagged to the snapshot they were formed against, and stale ones must be dropped.
-4. **Event-driven deliberation.** The model should be consulted when something requires deliberation — a drive crossing a threshold, a surprise, a conflict — not on a fixed poll.
+4. **Event-driven deliberation.** The model should be consulted when something requires deliberation (a drive crossing a threshold, a surprise, a conflict), not on a fixed poll.
 5. **Replaceability as an invariant.** If state leaks into the model's context in a way that cannot be reconstructed, the cortex is no longer an organ. The architecture should make it structurally impossible to depend on a particular model.
 6. **Failure semantics by layer.** The enclosure can crash, the creature can die, and the organ can fail. These are different events with different responses.
 

@@ -1,6 +1,6 @@
 # References
 
-**Status:** Working bibliography. Entries are limited to works the project has actually used. No fabricated citations.
+**Status:** Working bibliography. Entries are limited to works the project has used. No fabricated citations.
 
 ## Books
 

@@ -41,11 +41,11 @@ The critique's weakness was not in any individual claim but in the **shape of th
 
 ## 4. The resolutions
 
-**Point 6 is the whole game.** If the fast loop is thresholds, the creature visibly stops being a character between LLM calls. The fix is not a bigger fast loop; it is that **the character has to be expressible without language**. A small utility function over drives produces behavior — pacing, retreating, attending, repeating an action, abandoning a plan. That is personality in the space between words.
+**Point 6 is the whole game.** If the fast loop is thresholds, the creature visibly stops being a character between LLM calls. The fix is not a bigger fast loop; it is that **the character has to be expressible without language**. A small utility function over drives produces behavior: pacing, retreating, attending, repeating an action, abandoning a plan. That is personality in the space between words.
 
 **The veto needs auditability.** A veto that cannot be inspected is worse than no veto, because it becomes an unaccountable power source. Every veto is logged with the drive that fired, the proposal rejected, and the threshold.
 
-**The missing fitness function.** Homeostasis keeps the creature alive; it does not make it thrive. A perfectly homeostatic creature can be boring, repetitive, or pointless. The second axis — curiosity satisfied, competence gained, relationships maintained — should be implemented as **drives, not scores**, to avoid Goodharting.
+**The missing fitness function.** Homeostasis keeps the creature alive; it does not make it thrive. A perfectly homeostatic creature can be boring, repetitive, or pointless. The second axis (curiosity satisfied, competence gained, relationships maintained) should be implemented as **drives, not scores**, to avoid Goodharting.
 
 **The embodiment decision.** The options were game NPC, robot, software agent, and virtual pet on a real machine. The last is the synthesis: real stakes, fast iteration, and a real human relationship. The thin world is the cost, paid deliberately: it forces the creature to be worth talking to between LLM calls.
 
@@ -63,11 +63,11 @@ The procedural tier adds compilation (deliberate → routine) and decompilation 
 
 The critique was right that not everything can be built at once. The resolution:
 
-1. **Action contract** — non-retrofittable, build first.
-2. **The moment as a versioned snapshot** — build alongside.
-3. **The trace** — build alongside 1 and 2; it is the instrument for verifying them.
-4. **Heartbeat trigger with one interrupt** — deliberately under-built; hysteresis and refractory periods come when oscillation appears.
-5. **Heuristic predictor with a salience gate** — deliberately under-built; the gate is what matters, the predictor can be dumb.
+1. **Action contract.** Non-retrofittable, build first.
+2. **The moment as a versioned snapshot.** Build alongside.
+3. **The trace.** Build alongside 1 and 2; it is the instrument for verifying them.
+4. **Heartbeat trigger with one interrupt.** Deliberately under-built; hysteresis and refractory periods come when oscillation appears.
+5. **Heuristic predictor with a salience gate.** Deliberately under-built; the gate is what matters, the predictor can be dumb.
 
 Items 4 and 5 are where the critique is deliberately over-ridden for v1.
 
@@ -75,9 +75,9 @@ Items 4 and 5 are where the critique is deliberately over-ridden for v1.
 
 **Is this a creature you watch, or a creature that acts on your behalf?**
 
-Everything downstream — action schema, reversibility, how much the veto matters, whether the human is in the loop per-action or per-goal — flips on that answer.
+Everything downstream (action schema, reversibility, how much the veto matters, whether the human is in the loop per-action or per-goal) flips on that answer.
 
-The current answer: build the first three rungs of the ladder — observe, converse, act inside the enclosure — and treat "act on your behalf" as a capability grant, not a v1 feature.
+The current answer: build the first three rungs of the ladder (observe, converse, act inside the enclosure) and treat "act on your behalf" as a capability grant, not a v1 feature.
 
 ## References
 

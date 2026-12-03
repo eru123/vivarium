@@ -40,7 +40,7 @@ Homeostasis keeps the creature alive; it does not make it thrive. Intrinsic moti
 
 ## The cortical call budget
 
-The creature has a budget — tokens, calls, wall-clock. The trigger policy is the budget's enforcement mechanism:
+The creature has a budget: tokens, calls, wall-clock. The trigger policy is the budget's enforcement mechanism:
 
 - Heartbeat calls are cheap and predictable.
 - Interrupt calls are bounded by a rate limit and a refractory period.

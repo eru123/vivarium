@@ -26,7 +26,7 @@ Learned, compiled from repetition, executed without deliberation. This is the ti
 
 ## Compilation and decompilation
 
-The procedural tier implies a flow the original design lacked — a time dimension:
+The procedural tier implies a flow the original design lacked: a time dimension.
 
 - **Compilation:** the cortex repeatedly proposes the same goal→action sequence; the fast loop compiles it into a routine with a trigger condition. Now it runs without the LLM.
 - **Decompilation:** a routine fails repeatedly under novelty → it is escalated back to the cortex. The skill "breaks down" and becomes deliberate again, like biological automaticity.
@@ -46,16 +46,16 @@ This bidirectional flow is how deliberate behavior becomes character, and how ch
 - The two clocks (now three: reflex arc < fast loop < slow loop).
 - Drives as survival authority.
 - Auditability of every shaping force.
-- The LLM stays stateless and intermittent — in fact more so, because a competent creature needs it less.
+- The LLM stays stateless and intermittent, in fact more so, because a competent creature needs it less.
 
 ## Build order
 
 - **v1:** hand-coded reflexes and instincts. This gives the character-without-language property immediately.
-- **v2:** procedural learning. The compilation mechanism is the most dangerous thing to build early — a bad routine compiler produces confident wrong behavior at high frequency.
+- **v2:** procedural learning. The compilation mechanism is the most dangerous thing to build early. A bad routine compiler produces confident wrong behavior at high frequency.
 
 ## The observable test
 
-Cortex calls per unit of behavior should decline over time while competence rises. If the ratio stays flat as the creature develops, the procedural tier is not doing its job — the creature is still thinking its way through things it should have absorbed.
+Cortex calls per unit of behavior should decline over time while competence rises. If the ratio stays flat as the creature develops, the procedural tier is not doing its job. The creature is still thinking its way through things it should have absorbed.
 
 ## References
 

@@ -35,7 +35,7 @@ Every primitive declares:
 Every queue entry carries:
 
 - A time-to-live.
-- Invalidation conditions (e.g., "drop if target disappears").
+- Invalidation conditions (for example, "drop if target disappears").
 - The `world_version` it was formed against.
 
 ### 4. Preemption policy
@@ -46,7 +46,7 @@ Every queue entry carries:
 
 ### 5. Goals, not micromanagement
 
-The cortex emits **goals** — selections among the primitive vocabulary — not motion-level scripts. Routines (see [procedural-layer.md](procedural-layer.md)) expand goals into action sequences inside the fast loop. This keeps the contract small and the cortex's job bounded.
+The cortex emits **goals**, selections among the primitive vocabulary, not motion-level scripts. Routines (see [procedural-layer.md](procedural-layer.md)) expand goals into action sequences inside the fast loop. This keeps the contract small and the cortex's job bounded.
 
 ### 6. Validation before enqueueing
 

@@ -36,7 +36,7 @@ Semantic memory is what makes the creature's "beliefs" persist across model call
 
 ## Procedural memory
 
-Procedural memory stores compiled routines — action sequences with trigger conditions, expected outcomes, and success counters. See [procedural-layer.md](procedural-layer.md).
+Procedural memory stores compiled routines: action sequences with trigger conditions, expected outcomes, and success counters. See [procedural-layer.md](procedural-layer.md).
 
 The consolidation flow is bidirectional:
 
@@ -53,7 +53,7 @@ The consolidation flow is bidirectional:
 - Retrieved semantic and procedural memories relevant to the current situation.
 - `world_version` and `built_at`.
 
-The moment is the creature's answer to "what is it like to be me right now?" — as much as an engineering artifact can be. Its assembly is at least as important as the model that consumes it.
+The moment is the creature's answer to "what is it like to be me right now?", as much as an engineering artifact can be. Its assembly is at least as important as the model that consumes it.
 
 ## Forgetting
 

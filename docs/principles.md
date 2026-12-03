@@ -28,7 +28,7 @@
 
 ## 4. The character must be expressible without language
 
-**Rule:** The fast loop must be able to produce behavior that reads as character — approach, avoid, attend, persist, abort, idle — without calling the model.
+**Rule:** The fast loop must be able to produce behavior that reads as character (approach, avoid, attend, persist, abort, idle) without calling the model.
 
 **Rationale:** If the only expressive channel is the cortex, the cortex is the creature and the rest is scaffolding. The gaps between model calls are where the illusion of life is most fragile.
 
@@ -36,7 +36,7 @@
 
 ## 5. Every shaping force is logged
 
-**Rule:** Anything that biases action — a veto, a salience gate, an engagement weight, a drive threshold — is logged with its inputs.
+**Rule:** Anything that biases action (a veto, a salience gate, an engagement weight, a drive threshold) is logged with its inputs.
 
 **Rationale:** An unauditable shaping force is indistinguishable from a bug until it is expensive. A veto you cannot audit is a bug with authority.
 
@@ -60,7 +60,7 @@
 
 ## 8. Deliberation is event-driven, not polled
 
-**Rule:** The cortex is consulted on a heartbeat plus interrupts — drive thresholds, surprise, conflict — not on a fixed schedule alone.
+**Rule:** The cortex is consulted on a heartbeat plus interrupts (drive thresholds, surprise, conflict), not on a fixed schedule alone.
 
 **Rationale:** Polling wastes calls; pure interrupts starve deliberation. A hybrid keeps the creature reflective without making it wasteful.
 
@@ -68,7 +68,7 @@
 
 ## 9. The enclosure is the permission boundary
 
-**Rule:** The creature acts freely inside the vivarium — its own directory, processes, budget. Acting outside requires an explicit capability grant.
+**Rule:** The creature acts freely inside the vivarium: its own directory, processes, budget. Acting outside requires an explicit capability grant.
 
 **Rationale:** The enclosure is not just a metaphor; it is the safety boundary. It lets the creature be real without giving it unbounded authority.
 

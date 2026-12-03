@@ -6,9 +6,9 @@
 
 **Is this a creature you watch, or a creature that acts on your behalf?**
 
-Everything downstream — action schema, reversibility, how much the veto matters, whether the human is in the loop per-action or per-goal — flips on that answer.
+Everything downstream (action schema, reversibility, how much the veto matters, whether the human is in the loop per-action or per-goal) flips on that answer.
 
-Current direction: build the first three rungs — observe, converse, act inside the enclosure — and treat "act on your behalf" as a capability grant.
+Current direction: build the first three rungs (observe, converse, act inside the enclosure) and treat "act on your behalf" as a capability grant.
 
 ## Can procedural compilation from LLM intentions work?
 

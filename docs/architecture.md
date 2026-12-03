@@ -56,7 +56,7 @@ The original sketch has two clocks. The procedural layer adds a third, faster ti
 |---|---|---|---|
 | Reflex arc | sub-tick | No | Fixed stimulus→action; survival-critical |
 | Fast loop (instinct) | ≈10 Hz | Hand-coded | Expressive primitives; character |
-| Slow loop (cortex) | event-driven | — | Goals, novelty, teaching, reflection |
+| Slow loop (cortex) | event-driven | n/a | Goals, novelty, teaching, reflection |
 | Procedural routines | compiled | Yes | Learned action sequences; run without the cortex |
 
 Reflexes preempt the queue. Instincts produce behavior. The cortex selects goals and teaches routines. Procedural routines expand goals into actions inside the fast loop. See [procedural-layer.md](procedural-layer.md) for the full design.
@@ -95,7 +95,7 @@ A single loop with the model in it couples the creature's reaction time to model
 
 ## Why not full subsumption
 
-Brooks-style subsumption is a proven architecture, but it was designed for robots with fixed behaviors and no deliberation. Vivarium keeps the layering but adds a deliberative organ and a contract between layers. The difference is the action contract and the versioned snapshot — subsumption did not need them because it did not have a slow, expensive, unreliable deliberator.
+Brooks-style subsumption is a proven architecture, but it was designed for robots with fixed behaviors and no deliberation. Vivarium keeps the layering but adds a deliberative organ and a contract between layers. The difference is the action contract and the versioned snapshot. Subsumption did not need them because it did not have a slow, expensive, unreliable deliberator.
 
 ## References
 

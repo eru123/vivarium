@@ -4,7 +4,7 @@
 
 ## The arbitration problem
 
-Three tiers of control — reflex, instinct, cortex — can propose actions at the same time. The system needs a rule for who wins.
+Three tiers of control (reflex, instinct, cortex) can propose actions at the same time. The system needs a rule for who wins.
 
 **Rule:** Reflex > instinct > cortex, with the homeostat as the survival authority over all three.
 

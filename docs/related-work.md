@@ -4,7 +4,7 @@
 
 ## Subsumption and behavior-based robotics
 
-Brooks (1986) introduced the subsumption architecture: layered control systems in which fast reactive layers never wait for slower deliberative ones. Brooks (1991) went further, arguing for "intelligence without representation" — that intelligence could be built from the bottom up without central models.
+Brooks (1986) introduced the subsumption architecture: layered control systems in which fast reactive layers never wait for slower deliberative ones. Brooks (1991) went further, arguing for "intelligence without representation": intelligence could be built from the bottom up without central models.
 
 Vivarium inherits the layering and the principle that fast layers must not block on slow ones. It departs from Brooks in two ways: it adds a deliberative organ (the LLM), and it makes the interface between layers an explicit, versioned contract rather than a fixed wiring.
 
@@ -14,7 +14,7 @@ Wooldridge and Jennings (1995) survey the classical intelligent-agent literature
 
 Sumers et al. (2023) propose CoALA, a cognitive architecture for language agents that separates working memory, long-term memory, and action spaces. It is the closest conceptual relative: it treats the LLM as a component in a larger architecture rather than the whole agent.
 
-Vivarium differs in making the **process** — not the architecture diagram — the seat of continuity, and in making the fast loop a first-class character rather than a thin executor.
+Vivarium differs in making the **process**, not the architecture diagram, the seat of continuity, and in making the fast loop a first-class character rather than a thin executor.
 
 ## Game AI
 
@@ -36,7 +36,7 @@ The difference is embodiment and stakes: generative agents live in a simulated t
 
 ## Reflexion and verbal reinforcement
 
-Shinn et al. (2023) show that language agents can improve from verbal feedback stored in memory — "verbal reinforcement learning." This supports the idea that the cortex can learn without weight updates, which is important for the procedural layer: the model can teach routines through reflection.
+Shinn et al. (2023) show that language agents can improve from verbal feedback stored in memory, which the authors call "verbal reinforcement learning." This supports the idea that the cortex can learn without weight updates, which is important for the procedural layer: the model can teach routines through reflection.
 
 ## Predictive processing and active inference
 
@@ -60,7 +60,7 @@ This is the biological basis for the procedural layer: habits are compiled routi
 
 Langton (1989) defined artificial life as the study of life-as-it-could-be. Grand (2000) built *Creatures*, a commercial game with evolving, learning creatures. These projects share Vivarium's interest in building the conditions for life rather than simulating a fixed behavior.
 
-Vivarium's difference is the LLM as a deliberative organ — something ALife did not have — and the real-machine embodiment.
+Vivarium's difference is the LLM as a deliberative organ (something ALife did not have) and the real-machine embodiment.
 
 ## What is missing in the literature
 
@@ -72,7 +72,7 @@ No existing system combines:
 - Procedural compilation from deliberate intentions.
 - A real-machine embodiment with a human relationship channel.
 
-That combination is the project's contribution — if it works.
+That combination is the project's contribution, if it works.
 
 ## References
 
